@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-08-08T19:34:45.249367+00:00",
+  "generator": {
+    "name": "openaire-evidence-ledger",
+    "version": "0.1.0"
+  },
+  "status": "released",
+  "question_id": "responsible-ai-public-administration",
+  "api": {
+    "version": "v3",
+    "base_url": "https://api.openaire.eu/graph/v3",
+    "source_retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+    "search": {
+      "request_url": "https://api.openaire.eu/graph/v3/research-products?search=%22artificial+intelligence%22+AND+%22public+administration%22+AND+%28%22ethics%22+OR+%22risk%22+OR+%22responsible%22%29&type=%28%22publication%22+OR+%22dataset%22+OR+%22software%22%29&fromPublicationYear=2021&accessRightLabel=%28%22Open+Access%22+OR+%22Open+Source%22%29&sortBy=relevance+DESC&pageSize=12",
+      "elapsed_ms": 3147,
+      "header": {
+        "numFound": 338,
+        "maxScore": 15.722548,
+        "queryTime": 1210,
+        "page": 1,
+        "pageSize": 12
+      }
+    },
+    "searches": [
+      {
+        "scope": "combined",
+        "request_url": "https://api.openaire.eu/graph/v3/research-products?search=%22artificial+intelligence%22+AND+%22public+administration%22+AND+%28%22ethics%22+OR+%22risk%22+OR+%22responsible%22%29&type=%28%22publication%22+OR+%22dataset%22+OR+%22software%22%29&fromPublicationYear=2021&accessRightLabel=%28%22Open+Access%22+OR+%22Open+Source%22%29&sortBy=relevance+DESC&pageSize=12",
+        "elapsed_ms": 3147,
+        "header": {
+          "numFound": 338,
+          "maxScore": 15.722548,
+          "queryTime": 1210,
+          "page": 1,
+          "pageSize": 12
+        }
+      },
+      {
+        "scope": "type:publication",
+        "request_url": "https://api.openaire.eu/graph/v3/research-products?search=%22artificial+intelligence%22+AND+%22public+administration%22+AND+%28%22ethics%22+OR+%22risk%22+OR+%22responsible%22%29&type=publication&fromPublicationYear=2021&accessRightLabel=%28%22Open+Access%22+OR+%22Open+Source%22%29&sortBy=relevance+DESC&pageSize=12",
+        "elapsed_ms": 2467,
+        "header": {
+          "numFound": 337,
+          "maxScore": 15.722548,
+          "queryTime": 1116,
+          "page": 1,
+          "pageSize": 12
+        }
+      },
+      {
+        "scope": "type:dataset",
+        "request_url": "https://api.openaire.eu/graph/v3/research-products?search=%22artificial+intelligence%22+AND+%22public+administration%22+AND+%28%22ethics%22+OR+%22risk%22+OR+%22responsible%22%29&type=dataset&fromPublicationYear=2021&accessRightLabel=%28%22Open+Access%22+OR+%22Open+Source%22%29&sortBy=relevance+DESC&pageSize=12",
+        "elapsed_ms": 2114,
+        "header": {
+          "numFound": 1,
+          "maxScore": 4.55738,
+          "queryTime": 1073,
+          "page": 1,
+          "pageSize": 12
+        }
+      },
+      {
+        "scope": "type:software",
+        "request_url": "https://api.openaire.eu/graph/v3/research-products?search=%22artificial+intelligence%22+AND+%22public+administration%22+AND+%28%22ethics%22+OR+%22risk%22+OR+%22responsible%22%29&type=software&fromPublicationYear=2021&accessRightLabel=%28%22Open+Access%22+OR+%22Open+Source%22%29&sortBy=relevance+DESC&pageSize=12",
+        "elapsed_ms": 1449,
+        "header": {
+          "numFound": 0,
+          "maxScore": 0.0,
+          "queryTime": 529,
+          "page": 1,
+          "pageSize": 12
+        }
+      }
+    ],
+    "hydrated_record_count": 8,
+    "snapshot_sha256": "0ac1e86133331a5cd40e8b18b4b2b958f957fa872d09c5f6e1812ec2ee7eea4f",
+    "attribution": {
+      "source": "OpenAIRE Graph",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "dataset_doi": "https://doi.org/10.5281/zenodo.3516917",
+      "changes": [
+        "query-filtered and type-stratified selection",
+        "selected metadata fields normalized into an evidence ledger",
+        "HTML markup removed from descriptions for display",
+        "provenance pointers and value hashes added"
+      ]
+    }
+  },
+  "mcp": {
+    "status": "not_run",
+    "server": null,
+    "tools": [],
+    "calls": [],
+    "verified_candidate_ids": [],
+    "rejected_candidate_count": 0,
+    "note": "Alien AI Gateway access has not been received yet. No MCP tool names or results are invented; a real tools/list trace will replace this marker."
+  },
+  "record_ids": [
+    "doi_dedup___::2108ea04f779cca4f802a08edbf520c5",
+    "475c1990cbb2::e9c4cfa6854d6bcc85b1b5b5e0da3e27",
+    "doi_dedup___::8b40365f245ae18f15324887a4fc533a",
+    "doi_dedup___::9afdd64526b5c8608642ee1ec705cbe7",
+    "doi_dedup___::f1d8f222f0695870529a4ce2b8d6eef2",
+    "doi_dedup___::89d55ce4fb37a378debf82718528c8a8",
+    "doi_________::bdb247161edaa44c1e77e3c6d0570205",
+    "doi_________::b42c0e1cad56a2a72db0c9482af74a31"
+  ],
+  "claim_count": 144,
+  "files": {
+    "evidence-pack.json": {
+      "sha256": "3cf986c1464bc5bbc9114fd8a1bf0a2323286c9ba820e34a724d7c11c0623edb",
+      "bytes": 132070
+    },
+    "evidence-pack.md": {
+      "sha256": "78f563e8630172b34ba9806583d94adc374795dd118cb30183cdd27e043939ab",
+      "bytes": 37100
+    },
+    "evidence-pack.html": {
+      "sha256": "fb08a4685e819c8df3ab09132194a679b667dff653c7d4563ccd559c8599f429",
+      "bytes": 57153
+    }
+  },
+  "warnings": [
+    "This pack verifies OpenAIRE metadata fields, not the scientific claims in the outputs.",
+    "The search is a reproducible shortlist, not a systematic or exhaustive review.",
+    "Citation counts and metadata completeness are not scientific quality scores.",
+    "No Alien MCP run is claimed in this build."
+  ]
+}

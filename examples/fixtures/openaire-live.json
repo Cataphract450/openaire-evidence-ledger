@@ -1,0 +1,2112 @@
+{
+  "schema_version": "1.0",
+  "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+  "api_version": "v3",
+  "base_url": "https://api.openaire.eu/graph/v3",
+  "search": {
+    "request_url": "https://api.openaire.eu/graph/v3/research-products?search=%22artificial+intelligence%22+AND+%22public+administration%22+AND+%28%22ethics%22+OR+%22risk%22+OR+%22responsible%22%29&type=%28%22publication%22+OR+%22dataset%22+OR+%22software%22%29&fromPublicationYear=2021&accessRightLabel=%28%22Open+Access%22+OR+%22Open+Source%22%29&sortBy=relevance+DESC&pageSize=12",
+    "elapsed_ms": 3147,
+    "header": {
+      "numFound": 338,
+      "maxScore": 15.722548,
+      "queryTime": 1210,
+      "page": 1,
+      "pageSize": 12
+    }
+  },
+  "searches": [
+    {
+      "scope": "combined",
+      "request_url": "https://api.openaire.eu/graph/v3/research-products?search=%22artificial+intelligence%22+AND+%22public+administration%22+AND+%28%22ethics%22+OR+%22risk%22+OR+%22responsible%22%29&type=%28%22publication%22+OR+%22dataset%22+OR+%22software%22%29&fromPublicationYear=2021&accessRightLabel=%28%22Open+Access%22+OR+%22Open+Source%22%29&sortBy=relevance+DESC&pageSize=12",
+      "elapsed_ms": 3147,
+      "header": {
+        "numFound": 338,
+        "maxScore": 15.722548,
+        "queryTime": 1210,
+        "page": 1,
+        "pageSize": 12
+      }
+    },
+    {
+      "scope": "type:publication",
+      "request_url": "https://api.openaire.eu/graph/v3/research-products?search=%22artificial+intelligence%22+AND+%22public+administration%22+AND+%28%22ethics%22+OR+%22risk%22+OR+%22responsible%22%29&type=publication&fromPublicationYear=2021&accessRightLabel=%28%22Open+Access%22+OR+%22Open+Source%22%29&sortBy=relevance+DESC&pageSize=12",
+      "elapsed_ms": 2467,
+      "header": {
+        "numFound": 337,
+        "maxScore": 15.722548,
+        "queryTime": 1116,
+        "page": 1,
+        "pageSize": 12
+      }
+    },
+    {
+      "scope": "type:dataset",
+      "request_url": "https://api.openaire.eu/graph/v3/research-products?search=%22artificial+intelligence%22+AND+%22public+administration%22+AND+%28%22ethics%22+OR+%22risk%22+OR+%22responsible%22%29&type=dataset&fromPublicationYear=2021&accessRightLabel=%28%22Open+Access%22+OR+%22Open+Source%22%29&sortBy=relevance+DESC&pageSize=12",
+      "elapsed_ms": 2114,
+      "header": {
+        "numFound": 1,
+        "maxScore": 4.55738,
+        "queryTime": 1073,
+        "page": 1,
+        "pageSize": 12
+      }
+    },
+    {
+      "scope": "type:software",
+      "request_url": "https://api.openaire.eu/graph/v3/research-products?search=%22artificial+intelligence%22+AND+%22public+administration%22+AND+%28%22ethics%22+OR+%22risk%22+OR+%22responsible%22%29&type=software&fromPublicationYear=2021&accessRightLabel=%28%22Open+Access%22+OR+%22Open+Source%22%29&sortBy=relevance+DESC&pageSize=12",
+      "elapsed_ms": 1449,
+      "header": {
+        "numFound": 0,
+        "maxScore": 0.0,
+        "queryTime": 529,
+        "page": 1,
+        "pageSize": 12
+      }
+    }
+  ],
+  "hydration": [
+    {
+      "record_id": "doi_dedup___::2108ea04f779cca4f802a08edbf520c5",
+      "request_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A2108ea04f779cca4f802a08edbf520c5",
+      "elapsed_ms": 1083,
+      "sha256": "77cc20dc456be7a49ae5ec270f746efd7fda461c3e77f88a80bd3390c3d5fe50"
+    },
+    {
+      "record_id": "475c1990cbb2::e9c4cfa6854d6bcc85b1b5b5e0da3e27",
+      "request_url": "https://api.openaire.eu/graph/v3/research-products/475c1990cbb2%3A%3Ae9c4cfa6854d6bcc85b1b5b5e0da3e27",
+      "elapsed_ms": 1084,
+      "sha256": "c2d370c0988e890bc82c58ab5f41da42bc27abac2918887d25a956be5e4ea1fc"
+    },
+    {
+      "record_id": "doi_dedup___::8b40365f245ae18f15324887a4fc533a",
+      "request_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A8b40365f245ae18f15324887a4fc533a",
+      "elapsed_ms": 980,
+      "sha256": "9c4c918182cadcc3c5a77a1b450645b0d1b1db9f7e86e2e2ac79c157199d3950"
+    },
+    {
+      "record_id": "doi_dedup___::9afdd64526b5c8608642ee1ec705cbe7",
+      "request_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A9afdd64526b5c8608642ee1ec705cbe7",
+      "elapsed_ms": 959,
+      "sha256": "1d594c3309913e72370c14e6cb9385f593969f5f30ebe92c38ba0769707f5942"
+    },
+    {
+      "record_id": "doi_dedup___::f1d8f222f0695870529a4ce2b8d6eef2",
+      "request_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3Af1d8f222f0695870529a4ce2b8d6eef2",
+      "elapsed_ms": 988,
+      "sha256": "ee890074f9e7c70f79c81992f4cfb725001138ee1a1f2e7a60c6128f2b9b02be"
+    },
+    {
+      "record_id": "doi_dedup___::89d55ce4fb37a378debf82718528c8a8",
+      "request_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A89d55ce4fb37a378debf82718528c8a8",
+      "elapsed_ms": 946,
+      "sha256": "93198f455d4d9720618d35f2bbb8e055f0b0f9c2271810e48821382b07c9b378"
+    },
+    {
+      "record_id": "doi_________::bdb247161edaa44c1e77e3c6d0570205",
+      "request_url": "https://api.openaire.eu/graph/v3/research-products/doi_________%3A%3Abdb247161edaa44c1e77e3c6d0570205",
+      "elapsed_ms": 1145,
+      "sha256": "2246efead06775fe394c80eea53fb9e8a17111ff00c9a52703a6a6053f6ca58d"
+    },
+    {
+      "record_id": "doi_________::b42c0e1cad56a2a72db0c9482af74a31",
+      "request_url": "https://api.openaire.eu/graph/v3/research-products/doi_________%3A%3Ab42c0e1cad56a2a72db0c9482af74a31",
+      "elapsed_ms": 1068,
+      "sha256": "5c05ce45451b0f556e187170a61fbfa26753b2e4b880906403bbfb357e7c05a4"
+    }
+  ],
+  "records": [
+    {
+      "authors": [
+        {
+          "id": null,
+          "fullName": "Dr. Renu Bala",
+          "name": null,
+          "surname": "Dr. Renu Bala",
+          "rank": 1,
+          "pid": null
+        }
+      ],
+      "openAccessColor": null,
+      "publiclyFunded": false,
+      "eoscIfGuidelines": null,
+      "type": "publication",
+      "language": {
+        "code": "und",
+        "label": "Undetermined"
+      },
+      "countries": null,
+      "subjects": [
+        {
+          "subject": {
+            "scheme": "FOS",
+            "value": "05 social sciences"
+          },
+          "provenance": null
+        },
+        {
+          "subject": {
+            "scheme": "FOS",
+            "value": "0506 political science"
+          },
+          "provenance": null
+        }
+      ],
+      "mainTitle": "Artificial Intelligence and the Future of Public Administration: Navigating Ethics, Efficiency, and Democratic Accountability in Algorithmic Governance",
+      "subTitle": null,
+      "descriptions": null,
+      "publicationDate": "2025-09-16",
+      "publisher": "Jalis Ahmad",
+      "embargoEndDate": null,
+      "sources": null,
+      "formats": null,
+      "contributors": null,
+      "coverages": null,
+      "bestAccessRight": {
+        "code": "c_abf2",
+        "label": "OPEN",
+        "scheme": "http://vocabularies.coar-repositories.org/documentation/access_rights/"
+      },
+      "container": null,
+      "documentationUrls": null,
+      "codeRepositoryUrl": null,
+      "programmingLanguage": null,
+      "contactPeople": null,
+      "contactGroups": null,
+      "tools": null,
+      "size": null,
+      "version": null,
+      "geoLocations": null,
+      "id": "doi_dedup___::2108ea04f779cca4f802a08edbf520c5",
+      "originalIds": [
+        "50|datacite____::2108ea04f779cca4f802a08edbf520c5",
+        "10.5281/zenodo.17136454",
+        "oai:zenodo.org:17136454",
+        "50|od______2659::2108ea04f779cca4f802a08edbf520c5",
+        "50|datacite____::d58e3d2232302024623f4e5f26e4c966",
+        "10.5281/zenodo.17136453"
+      ],
+      "pids": [
+        {
+          "scheme": "doi",
+          "value": "10.5281/zenodo.17136454"
+        },
+        {
+          "scheme": "doi",
+          "value": "10.5281/zenodo.17136453"
+        }
+      ],
+      "dateOfCollection": null,
+      "lastUpdateTimeStamp": null,
+      "indicators": {
+        "citationImpact": {
+          "citationCount": 0.0,
+          "influence": 2.1921431e-09,
+          "popularity": 2.2912217e-09,
+          "impulse": 0.0,
+          "citationClass": "C5",
+          "influenceClass": "C5",
+          "impulseClass": "C5",
+          "popularityClass": "C5"
+        }
+      },
+      "projects": null,
+      "organizations": null,
+      "communities": [
+        {
+          "code": "eosc",
+          "label": "EOSC",
+          "provenance": null
+        }
+      ],
+      "collectedFrom": [
+        {
+          "key": "openaire____::9e3be59865b2c1c335d32dae2fe7b254",
+          "value": "Datacite"
+        },
+        {
+          "key": "opendoar____::358aee4cc897452c00244351e4d91f69",
+          "value": "ZENODO"
+        }
+      ],
+      "instances": [
+        {
+          "pids": [
+            {
+              "scheme": "doi",
+              "value": "10.5281/zenodo.17136454"
+            }
+          ],
+          "license": "CC BY",
+          "type": "Article",
+          "urls": [
+            "https://dx.doi.org/10.5281/zenodo.17136454"
+          ],
+          "publicationDate": "2025-09-16",
+          "refereed": "nonPeerReviewed",
+          "hostedBy": {
+            "key": "opendoar____::358aee4cc897452c00244351e4d91f69",
+            "value": "ZENODO"
+          },
+          "collectedFrom": {
+            "key": "openaire____::9e3be59865b2c1c335d32dae2fe7b254",
+            "value": "Datacite"
+          }
+        },
+        {
+          "pids": [
+            {
+              "scheme": "doi",
+              "value": "10.5281/zenodo.17136454"
+            }
+          ],
+          "alternateIdentifiers": [
+            {
+              "scheme": "oai",
+              "value": "oai:zenodo.org:17136454"
+            }
+          ],
+          "license": "CC BY",
+          "accessRight": {
+            "code": "c_abf2",
+            "label": "OPEN",
+            "scheme": "http://vocabularies.coar-repositories.org/documentation/access_rights/",
+            "openAccessRoute": null
+          },
+          "type": "Article",
+          "urls": [
+            "http://dx.doi.org/10.5281/zenodo.17136454",
+            "https://zenodo.org/records/17136454"
+          ],
+          "publicationDate": "2025-09-16",
+          "refereed": "nonPeerReviewed",
+          "hostedBy": {
+            "key": "opendoar____::358aee4cc897452c00244351e4d91f69",
+            "value": "ZENODO"
+          },
+          "collectedFrom": {
+            "key": "opendoar____::358aee4cc897452c00244351e4d91f69",
+            "value": "ZENODO"
+          }
+        },
+        {
+          "pids": [
+            {
+              "scheme": "doi",
+              "value": "10.5281/zenodo.17136453"
+            }
+          ],
+          "license": "CC BY",
+          "type": "Article",
+          "urls": [
+            "https://dx.doi.org/10.5281/zenodo.17136453"
+          ],
+          "publicationDate": "2025-09-16",
+          "refereed": "nonPeerReviewed",
+          "hostedBy": {
+            "key": "opendoar____::358aee4cc897452c00244351e4d91f69",
+            "value": "ZENODO"
+          },
+          "collectedFrom": {
+            "key": "openaire____::9e3be59865b2c1c335d32dae2fe7b254",
+            "value": "Datacite"
+          }
+        }
+      ],
+      "links": [],
+      "otherTitles": null,
+      "inDiamondJournal": false,
+      "green": true,
+      "isGreen": true,
+      "isInDiamondJournal": false
+    },
+    {
+      "authors": [
+        {
+          "id": null,
+          "fullName": "Government and Municipalities of Québec | Gouvernement et municipalités du Québec",
+          "name": null,
+          "surname": null,
+          "rank": 1,
+          "pid": null
+        }
+      ],
+      "openAccessColor": null,
+      "publiclyFunded": null,
+      "eoscIfGuidelines": null,
+      "type": "dataset",
+      "language": {
+        "code": "und",
+        "label": "Undetermined"
+      },
+      "countries": [
+        {
+          "code": "CA",
+          "label": "Canada",
+          "provenance": null
+        }
+      ],
+      "subjects": [
+        {
+          "subject": {
+            "scheme": "keyword",
+            "value": "Artificial intelligence"
+          },
+          "provenance": null
+        },
+        {
+          "subject": {
+            "scheme": "keyword",
+            "value": "Public services"
+          },
+          "provenance": null
+        },
+        {
+          "subject": {
+            "scheme": "keyword",
+            "value": "Ia"
+          },
+          "provenance": null
+        },
+        {
+          "subject": {
+            "scheme": "keyword",
+            "value": "Artificial intelligence system"
+          },
+          "provenance": null
+        },
+        {
+          "subject": {
+            "scheme": "keyword",
+            "value": "Numeric"
+          },
+          "provenance": null
+        },
+        {
+          "subject": {
+            "scheme": "keyword",
+            "value": "Administration publique"
+          },
+          "provenance": null
+        },
+        {
+          "subject": {
+            "scheme": "keyword",
+            "value": "Computer systems"
+          },
+          "provenance": null
+        },
+        {
+          "subject": {
+            "scheme": "keyword",
+            "value": "Algorithme"
+          },
+          "provenance": null
+        },
+        {
+          "subject": {
+            "scheme": "keyword",
+            "value": "Numérique"
+          },
+          "provenance": null
+        },
+        {
+          "subject": {
+            "scheme": "keyword",
+            "value": "Ai"
+          },
+          "provenance": null
+        },
+        {
+          "subject": {
+            "scheme": "keyword",
+            "value": "Projets informatiques"
+          },
+          "provenance": null
+        },
+        {
+          "subject": {
+            "scheme": "keyword",
+            "value": "IAG"
+          },
+          "provenance": null
+        },
+        {
+          "subject": {
+            "scheme": "keyword",
+            "value": "IA"
+          },
+          "provenance": null
+        },
+        {
+          "subject": {
+            "scheme": "keyword",
+            "value": "ia"
+          },
+          "provenance": null
+        },
+        {
+          "subject": {
+            "scheme": "keyword",
+            "value": "Public administration"
+          },
+          "provenance": null
+        },
+        {
+          "subject": {
+            "scheme": "keyword",
+            "value": "Computing"
+          },
+          "provenance": null
+        },
+        {
+          "subject": {
+            "scheme": "keyword",
+            "value": "IT projects"
+          },
+          "provenance": null
+        },
+        {
+          "subject": {
+            "scheme": "keyword",
+            "value": "Intelligence artificielle"
+          },
+          "provenance": null
+        },
+        {
+          "subject": {
+            "scheme": "keyword",
+            "value": "Informatique"
+          },
+          "provenance": null
+        },
+        {
+          "subject": {
+            "scheme": "keyword",
+            "value": "Services publics"
+          },
+          "provenance": null
+        },
+        {
+          "subject": {
+            "scheme": "keyword",
+            "value": "Algorithm"
+          },
+          "provenance": null
+        },
+        {
+          "subject": {
+            "scheme": "keyword",
+            "value": "Systèmes informatiques"
+          },
+          "provenance": null
+        },
+        {
+          "subject": {
+            "scheme": "keyword",
+            "value": "AI"
+          },
+          "provenance": null
+        },
+        {
+          "subject": {
+            "scheme": "keyword",
+            "value": "ai"
+          },
+          "provenance": null
+        },
+        {
+          "subject": {
+            "scheme": "keyword",
+            "value": "Système intelligence artificielle"
+          },
+          "provenance": null
+        },
+        {
+          "subject": {
+            "scheme": "keyword",
+            "value": "government_and_politics"
+          },
+          "provenance": null
+        }
+      ],
+      "mainTitle": "Public portrait of the uses of AI in the Quebec public administration",
+      "subTitle": null,
+      "descriptions": [
+        "Dans une perspective de transparence et pour assurer la cohérence de l'action gouvernementale en matière d'intelligence artificielle (IA), le ministre de la Cybersécurité et du Numérique a pris, le 28 février 2024, l'arrêté numéro 2024-01 concernant des exigences en matière de ressources informationnelles au regard de l'utilisation de l'intelligence artificielle par les organismes publics. Cette nouvelle obligation a permis au ministère de la Cybersécurité et du Numérique (MCN) de documenter les cas d'utilisations de l'IA dans l'administration publique et d'en établir un portrait. Les informations contenues dans le fichier proviennent donc d'une collecte réalisée auprès des organismes publics. Le portrait présente l'ensemble des initiatives qui sont actuellement en développement ou en production au sein des organismes publics. Toutefois, pour des raisons évidentes de sécurité, les initiatives en lien avec la cybersécurité sont exclues. Pour la même raison, le nom commercial des solutions et des fournisseurs de solutions a été modifié pour un nom générique. Les données contiennent le nom de l'actif informatique, du projet ou de l'initiative en IA, sa catégorie, l'organisme public responsable, le portefeuille ministériel auquel l'organisme est rattaché, les bénéfices associés ainsi que son statut. _Les catégories sont :_ * Aide à la décision, planification et/ou prédiction : Système d'IA utilisé principalement comme outil d'aide à la décision, à la planification ou pour faire des prédictions. * Analyse des comportements/sentiments : Système d'IA utilisé principalement pour faire de l'analyse de comportement ou pour l'analyse de sentiments. * Assistant/agent conversationnel : Système d'IA utilisant la communication en langage naturel et principalement utilisé pour l'assistance à des tâches spécifiques ou pour maintenir une conversation avec un utilisateur. * Automatisation : Système d'IA utilisé principalement pour l'automatisation de tâches et/ou de processus définis et ciblés. * Expérience utilisateur - Personnalisation : Système d'IA utilisé principalement pour l'amélioration de l'expérience utilisateur sur des plateformes ou des sites web (exemple : faciliter les recherches, personnaliser le contenu, etc.). * Formation et apprentissage assisté par l'IA : Système d'IA utilisé principalement dans le cadre de formation et dans l'assistance à l'apprentissage. * Gestion géomatique et géospatiale : Système d'IA utilisé pour la gestion forestière, géologique, cartographique et la géomatique. * Laboratoire et équipement : Initiative ou projet visant la mise en place d'un laboratoire d'expérimentation et/ou l'acquisition d'équipements informatiques dédiés au développement de l'IA . * Système électronique connecté et intelligence ambiante : Système d'IA intégré à des initiatives ou projet visant la mise en œuvre d'un système électronique intelligent, de l'intelligence ambiante ou d'objets connectés. * Traitement d'image : Système d'IA utilisé principalement pour le traitement et l'analyse d'image. _Les statuts sont :_ * Développement de la solution : Ce statut englobe les projets ou initiatives qui sont au stade de développement/acquisition ou en phase de test et validation du cycle de développement d'un système d'IA. * Solution en production : Ce statut englobe les projets ou initiatives qui sont à l'étape de déploiement/intégration ou de maintien et support du cycle de développement d'un système d'IA. * Information indisponible : Ce statut indique que l'information n'a pu être confirmée par l'organisme responsable du projet ou de l'initiative.",
+        "In a perspective of transparency and to ensure the coherence of government action in the field of artificial intelligence (AI), the Minister of Cybersecurity and Digital Technology issued, on February 28, 2024, decree number 2024-01 concerning information resource requirements with regard to the use of artificial intelligence by public organizations. This new obligation allowed the Ministry of Cybersecurity and Digital Affairs (MCN) to document the use cases of AI in public administration and to establish a portrait of them. The information contained in the file therefore comes from a collection carried out from public bodies. The portrait shows all the initiatives that are currently under development or in production within public organizations. However, for obvious security reasons, cybersecurity initiatives are excluded. For the same reason, the commercial name of solutions and solution providers has been changed to a generic name. The data contains the name of the IT asset, project or AI initiative, its category, the responsible public body, the ministerial portfolio to which the organization is attached, the associated benefits and its status. _The categories are:_ * Decision support, planning and/or prediction: AI system used mainly as a tool to support decision, planning or to make predictions. * Behavior/Sentiment Analysis: AI system used primarily for behavior analysis or for feeling analysis. * Conversational Assistant/Agent: An AI system that uses natural language communication and is primarily used to assist with specific tasks or to maintain a conversation with a user. * Automation: AI system used primarily for the automation of defined and targeted tasks and/or processes. * User experience - Personalization: AI system used mainly to improve the user experience on platforms or websites (example: facilitate searches, personalize content, etc.). * AI-assisted training and learning: An AI system used primarily for training and learning assistance. * Geomatic and geospatial management: AI system used for forest, geological, cartographic, and geomatic management. * Laboratory and equipment: Initiative or project aimed at the establishment of an experimental laboratory and/or the acquisition of computer equipment dedicated to the development of AI. * Connected electronic system and ambient intelligence: AI system integrated into initiatives or projects aimed at the implementation of an intelligent electronic system, ambient intelligence or connected objects. * Image processing: AI system used primarily for image processing and analysis. _The statuses are:_ * Solution development: This status includes projects or initiatives that are in the development/acquisition stage or in the testing and validation phase of the development cycle of an AI system. * Solution in production: This status includes projects or initiatives that are in the deployment/integration or maintenance and support stages of the development cycle of an AI system. * Information not available: This status indicates that the information could not be confirmed by the organization responsible for the project or initiative."
+      ],
+      "publicationDate": "2024-11-08",
+      "publisher": "Open Data Canada",
+      "embargoEndDate": null,
+      "sources": null,
+      "formats": null,
+      "contributors": null,
+      "coverages": null,
+      "bestAccessRight": {
+        "code": "c_abf2",
+        "label": "OPEN",
+        "scheme": "http://vocabularies.coar-repositories.org/documentation/access_rights/"
+      },
+      "container": null,
+      "documentationUrls": null,
+      "codeRepositoryUrl": null,
+      "programmingLanguage": null,
+      "contactPeople": null,
+      "contactGroups": null,
+      "tools": null,
+      "size": null,
+      "version": null,
+      "geoLocations": null,
+      "id": "475c1990cbb2::e9c4cfa6854d6bcc85b1b5b5e0da3e27",
+      "originalIds": [
+        "oai:open.canada.ca:1c9131d2-ab2a-4513-9a46-945b2bc96e1b",
+        "50|475c1990cbb2::e9c4cfa6854d6bcc85b1b5b5e0da3e27"
+      ],
+      "pids": null,
+      "dateOfCollection": null,
+      "lastUpdateTimeStamp": null,
+      "indicators": {
+        "citationImpact": {
+          "citationCount": 0.0,
+          "influence": 2.1921431e-09,
+          "popularity": 1.9795807e-09,
+          "impulse": 0.0,
+          "citationClass": "C5",
+          "influenceClass": "C5",
+          "impulseClass": "C5",
+          "popularityClass": "C5"
+        }
+      },
+      "projects": null,
+      "organizations": null,
+      "communities": null,
+      "collectedFrom": [
+        {
+          "key": "openaire____::3795d6478e30e2c9f787d427ff160944",
+          "value": "Lunaris"
+        }
+      ],
+      "instances": [
+        {
+          "accessRight": {
+            "code": "c_abf2",
+            "label": "OPEN",
+            "scheme": "http://vocabularies.coar-repositories.org/documentation/access_rights/",
+            "openAccessRoute": null
+          },
+          "type": "Dataset",
+          "urls": [
+            "https://open.canada.ca/data/en/dataset/1c9131d2-ab2a-4513-9a46-945b2bc96e1b"
+          ],
+          "publicationDate": "2024-11-08",
+          "refereed": "nonPeerReviewed",
+          "hostedBy": {
+            "key": "openaire____::3795d6478e30e2c9f787d427ff160944",
+            "value": "Lunaris"
+          },
+          "collectedFrom": {
+            "key": "openaire____::3795d6478e30e2c9f787d427ff160944",
+            "value": "Lunaris"
+          }
+        }
+      ],
+      "links": null,
+      "otherTitles": [
+        "Portrait public des utilisations de l'IA dans l'administration publique québécoise"
+      ],
+      "inDiamondJournal": null,
+      "green": null,
+      "isGreen": null,
+      "isInDiamondJournal": null
+    },
+    {
+      "authors": [
+        {
+          "id": "orcid_______::36dc1612b067aa0b120f5c096e4e7d92",
+          "fullName": "Roman S. Stupin",
+          "name": "Roman S.",
+          "surname": "Stupin",
+          "rank": 1,
+          "pid": {
+            "id": {
+              "scheme": "orcid",
+              "value": "0000-0001-9594-7480"
+            },
+            "provenance": null
+          }
+        }
+      ],
+      "openAccessColor": "gold",
+      "publiclyFunded": false,
+      "eoscIfGuidelines": null,
+      "type": "publication",
+      "language": {
+        "code": "und",
+        "label": "Undetermined"
+      },
+      "countries": null,
+      "subjects": [
+        {
+          "subject": {
+            "scheme": "keyword",
+            "value": "Social sciences (General)"
+          },
+          "provenance": null
+        },
+        {
+          "subject": {
+            "scheme": "keyword",
+            "value": "H1-99"
+          },
+          "provenance": null
+        },
+        {
+          "subject": {
+            "scheme": "keyword",
+            "value": "digital government"
+          },
+          "provenance": null
+        },
+        {
+          "subject": {
+            "scheme": "keyword",
+            "value": "JF20-2112"
+          },
+          "provenance": null
+        },
+        {
+          "subject": {
+            "scheme": "FOS",
+            "value": "0502 economics and business"
+          },
+          "provenance": null
+        },
+        {
+          "subject": {
+            "scheme": "FOS",
+            "value": "05 social sciences"
+          },
+          "provenance": null
+        },
+        {
+          "subject": {
+            "scheme": "keyword",
+            "value": "ai readiness level"
+          },
+          "provenance": null
+        },
+        {
+          "subject": {
+            "scheme": "FOS",
+            "value": "0509 other social sciences"
+          },
+          "provenance": null
+        },
+        {
+          "subject": {
+            "scheme": "keyword",
+            "value": "Political institutions and public administration (General)"
+          },
+          "provenance": null
+        },
+        {
+          "subject": {
+            "scheme": "keyword",
+            "value": "artificial intelligence in public administration"
+          },
+          "provenance": null
+        },
+        {
+          "subject": {
+            "scheme": "keyword",
+            "value": "e-government"
+          },
+          "provenance": null
+        }
+      ],
+      "mainTitle": "AI Readiness Level in Public Administration: Case of the Russian Federation",
+      "subTitle": null,
+      "descriptions": [
+        "<jats:p>The study explores approaches to the analysis of measurable indicators of artificial intelligence and its use in the system of sectoral public administration. As a part of the research the author developed the methodological basis for assessing the likelihood of the emergence of artificial intelligence. The research proposed analysis of the external base, technology, statistical reliability, education, labor market, citizens’ perspectives and development of the index of readiness for the emergence of artificial intelligence in sectoral public administration. The author carried out analysis of state functions and tasks for the introduction of artificial intelligence technologies, monitoring of measurable results of the introduction of artificial intelligence, analysis of government programs and cases of digital transformation based on AI technologies. It is shown, that currently, when using artificial intelligence solutions in the public sector, only individual problem blocks are mainly analyzed. The author states that a comprehensive index and a comprehensive risk analysis are not available both in Russia and abroad. The developed approaches to readiness assessment would help to reduce the costs of public administration and the risks of mistakes in the implementation of AI technologies.</jats:p>"
+      ],
+      "publicationDate": "2024-03-15",
+      "publisher": "Peoples' Friendship University of Russia",
+      "embargoEndDate": null,
+      "sources": [
+        "Crossref",
+        "RUDN Journal of Public Administration, Vol 11, Iss 1, Pp 157-172 (2024)"
+      ],
+      "formats": null,
+      "contributors": null,
+      "coverages": null,
+      "bestAccessRight": {
+        "code": "c_abf2",
+        "label": "OPEN",
+        "scheme": "http://vocabularies.coar-repositories.org/documentation/access_rights/"
+      },
+      "container": {
+        "name": "RUDN Journal of Public Administration",
+        "issnPrinted": "2312-8313",
+        "issnOnline": "2411-1228",
+        "issnLinking": null,
+        "ep": "172",
+        "iss": null,
+        "sp": "157",
+        "vol": "11",
+        "edition": null,
+        "conferencePlace": null,
+        "conferenceDate": null
+      },
+      "documentationUrls": null,
+      "codeRepositoryUrl": null,
+      "programmingLanguage": null,
+      "contactPeople": null,
+      "contactGroups": null,
+      "tools": null,
+      "size": null,
+      "version": null,
+      "geoLocations": null,
+      "id": "doi_dedup___::8b40365f245ae18f15324887a4fc533a",
+      "originalIds": [
+        "10.22363/2312-8313-2024-11-1-157-172",
+        "50|doiboost____|8b40365f245ae18f15324887a4fc533a",
+        "50|doajarticles::21d80f0767bd39a2478ab35aa2bfdac3",
+        "oai:doaj.org/article:f3a3b8ace9a4404e9daf6c877e3095ef"
+      ],
+      "pids": [
+        {
+          "scheme": "doi",
+          "value": "10.22363/2312-8313-2024-11-1-157-172"
+        }
+      ],
+      "dateOfCollection": null,
+      "lastUpdateTimeStamp": null,
+      "indicators": {
+        "citationImpact": {
+          "citationCount": 4.0,
+          "influence": 3.767746e-09,
+          "popularity": 5.1929683e-09,
+          "impulse": 4.0,
+          "citationClass": "C5",
+          "influenceClass": "C4",
+          "impulseClass": "C4",
+          "popularityClass": "C4"
+        }
+      },
+      "projects": null,
+      "organizations": [
+        {
+          "legalName": "National Research University Higher School of Economics",
+          "acronym": "HSE",
+          "id": "openorgs____::09b7bad2d223870b39555c88199e9c76",
+          "pids": [
+            {
+              "scheme": "GRID",
+              "value": "grid.410682.9"
+            },
+            {
+              "scheme": "fundref",
+              "value": "501100007251"
+            },
+            {
+              "scheme": "ISNI",
+              "value": "0000000405782005"
+            },
+            {
+              "scheme": "OrgRef",
+              "value": "10443874"
+            },
+            {
+              "scheme": "fundref",
+              "value": "501100007675"
+            },
+            {
+              "scheme": "ROR",
+              "value": "https://ror.org/055f7t516"
+            },
+            {
+              "scheme": "Wikidata",
+              "value": "Q1959511"
+            },
+            {
+              "scheme": "FundRef",
+              "value": "501100007251"
+            },
+            {
+              "scheme": "wikidata",
+              "value": "Q1959511"
+            },
+            {
+              "scheme": "mag_id",
+              "value": "118501908"
+            },
+            {
+              "scheme": "FundRef",
+              "value": "501100007675"
+            }
+          ]
+        },
+        {
+          "legalName": "Masaryk University",
+          "acronym": "MU",
+          "id": "openorgs____::d169c7407dd417152596908d48c11460",
+          "pids": [
+            {
+              "scheme": "GRID",
+              "value": "grid.10267.32"
+            },
+            {
+              "scheme": "wikidata",
+              "value": "Q763586"
+            },
+            {
+              "scheme": "ISNI",
+              "value": "0000000121940956"
+            },
+            {
+              "scheme": "PIC",
+              "value": "999880657"
+            },
+            {
+              "scheme": "fundref",
+              "value": "501100010653"
+            },
+            {
+              "scheme": "OrgRef",
+              "value": "1356109"
+            },
+            {
+              "scheme": "fundref",
+              "value": "501100011659"
+            },
+            {
+              "scheme": "FundRef",
+              "value": "501100010653"
+            },
+            {
+              "scheme": "FundRef",
+              "value": "501100011659"
+            },
+            {
+              "scheme": "OrgReg",
+              "value": "CZ0007"
+            },
+            {
+              "scheme": "Wikidata",
+              "value": "Q763586"
+            },
+            {
+              "scheme": "ROR",
+              "value": "https://ror.org/02j46qs45"
+            },
+            {
+              "scheme": "mag_id",
+              "value": "21449261"
+            }
+          ]
+        }
+      ],
+      "communities": null,
+      "collectedFrom": [
+        {
+          "key": "driver______::bee53aa31dc2cbb538c10c2b65fa5824",
+          "value": "DOAJ"
+        },
+        {
+          "key": "openaire____::081b82f96300b6a6e3d282bad31cb6e2",
+          "value": "Crossref"
+        }
+      ],
+      "instances": [
+        {
+          "pids": [
+            {
+              "scheme": "doi",
+              "value": "10.22363/2312-8313-2024-11-1-157-172"
+            }
+          ],
+          "license": "CC BY NC",
+          "accessRight": {
+            "code": "c_abf2",
+            "label": "OPEN",
+            "scheme": "http://vocabularies.coar-repositories.org/documentation/access_rights/",
+            "openAccessRoute": "gold"
+          },
+          "type": "Article",
+          "urls": [
+            "https://doi.org/10.22363/2312-8313-2024-11-1-157-172"
+          ],
+          "publicationDate": "2024-03-15",
+          "refereed": "peerReviewed",
+          "hostedBy": {
+            "key": "doajarticles::8a4b1135ea57a668341b0d3936a56bd9",
+            "value": "RUDN Journal of Public Administration"
+          },
+          "collectedFrom": {
+            "key": "openaire____::081b82f96300b6a6e3d282bad31cb6e2",
+            "value": "Crossref"
+          }
+        },
+        {
+          "alternateIdentifiers": [
+            {
+              "scheme": "doi",
+              "value": "10.22363/2312-8313-2024-11-1-157-172"
+            }
+          ],
+          "accessRight": {
+            "code": "c_abf2",
+            "label": "OPEN",
+            "scheme": "http://vocabularies.coar-repositories.org/documentation/access_rights/",
+            "openAccessRoute": "gold"
+          },
+          "type": "Article",
+          "urls": [
+            "https://doaj.org/article/f3a3b8ace9a4404e9daf6c877e3095ef"
+          ],
+          "publicationDate": "2024-03-01",
+          "refereed": "nonPeerReviewed",
+          "hostedBy": {
+            "key": "doajarticles::8a4b1135ea57a668341b0d3936a56bd9",
+            "value": "RUDN Journal of Public Administration"
+          },
+          "collectedFrom": {
+            "key": "driver______::bee53aa31dc2cbb538c10c2b65fa5824",
+            "value": "DOAJ"
+          }
+        }
+      ],
+      "links": [],
+      "otherTitles": null,
+      "inDiamondJournal": false,
+      "green": false,
+      "isGreen": false,
+      "isInDiamondJournal": false
+    },
+    {
+      "authors": [
+        {
+          "id": "orcid_______::376e434cf835b7a2bff15aaeb8495e26",
+          "fullName": "Nafiul Ahmad, Rafi",
+          "name": "Rafi",
+          "surname": "Nafiul Ahmad",
+          "rank": 1,
+          "pid": {
+            "id": {
+              "scheme": "orcid",
+              "value": "0009-0001-3009-2626"
+            },
+            "provenance": null
+          }
+        }
+      ],
+      "openAccessColor": null,
+      "publiclyFunded": null,
+      "eoscIfGuidelines": null,
+      "type": "publication",
+      "language": {
+        "code": "und",
+        "label": "Undetermined"
+      },
+      "countries": null,
+      "subjects": [
+        {
+          "subject": {
+            "scheme": "keyword",
+            "value": "Artificial Intelligence AI Safety AI Governance AI Policy Bangladesh Responsible AI AI Regulation AI Risk Management Digital Governance Emerging Technologies Public Policy National Framework"
+          },
+          "provenance": null
+        }
+      ],
+      "mainTitle": "National AI Safety Framework for Bangladesh",
+      "subTitle": null,
+      "descriptions": [
+        "National AI Safety Framework for Bangladesh (2026–2035)  The National AI Safety Framework for Bangladesh is a comprehensive risk-based governance and regulatory framework designed to ensure the safe, ethical, secure, and responsible development, deployment, and use of Artificial Intelligence across Bangladesh. Developed by Atlas AI Institute, the framework establishes national standards for AI safety, transparency, accountability, human rights protection, innovation governance, and risk management.  The framework introduces a five-tier AI risk classification model, sector-specific governance requirements, national oversight mechanisms, compliance obligations, and institutional structures to guide AI adoption across healthcare, finance, agriculture, education, public administration, law enforcement, critical infrastructure, and national security sectors.  Aligned with international best practices including OECD AI Principles, UNESCO AI Ethics Recommendation, ISO/IEC standards, NIST AI Risk Management Framework, and emerging global AI governance models, the framework aims to position Bangladesh as a responsible leader in AI governance among Global South nations.  The framework supports Bangladesh's long-term national development objectives by promoting trustworthy AI innovation, protecting fundamental rights, strengthening public institutions, enhancing economic competitiveness, and ensuring that artificial intelligence contributes to sustainable, inclusive, and equitable national progress through 2035.  Author: Nafiul Ahmad RafiInstitution: Atlas AI InstitutePublication Type: Policy Report / National FrameworkYear: 2026"
+      ],
+      "publicationDate": "2026-06-24",
+      "publisher": "Atlas AI Institute",
+      "embargoEndDate": null,
+      "sources": null,
+      "formats": null,
+      "contributors": null,
+      "coverages": null,
+      "bestAccessRight": {
+        "code": "c_abf2",
+        "label": "OPEN",
+        "scheme": "http://vocabularies.coar-repositories.org/documentation/access_rights/"
+      },
+      "container": null,
+      "documentationUrls": null,
+      "codeRepositoryUrl": null,
+      "programmingLanguage": null,
+      "contactPeople": null,
+      "contactGroups": null,
+      "tools": null,
+      "size": null,
+      "version": null,
+      "geoLocations": null,
+      "id": "doi_dedup___::9afdd64526b5c8608642ee1ec705cbe7",
+      "originalIds": [
+        "50|datacite____::9afdd64526b5c8608642ee1ec705cbe7",
+        "10.5281/zenodo.20820947",
+        "50|od______2659::9afdd64526b5c8608642ee1ec705cbe7",
+        "oai:zenodo.org:20820947",
+        "50|datacite____::c0599186cb38992288aef09d10aef1f8",
+        "10.5281/zenodo.20820946"
+      ],
+      "pids": [
+        {
+          "scheme": "doi",
+          "value": "10.5281/zenodo.20820947"
+        },
+        {
+          "scheme": "doi",
+          "value": "10.5281/zenodo.20820946"
+        }
+      ],
+      "dateOfCollection": null,
+      "lastUpdateTimeStamp": null,
+      "indicators": {
+        "citationImpact": {
+          "citationCount": 0.0,
+          "influence": 2.1921431e-09,
+          "popularity": 2.6569356e-09,
+          "impulse": 0.0,
+          "citationClass": "C5",
+          "influenceClass": "C5",
+          "impulseClass": "C5",
+          "popularityClass": "C5"
+        }
+      },
+      "projects": null,
+      "organizations": null,
+      "communities": [
+        {
+          "code": "eosc",
+          "label": "EOSC",
+          "provenance": null
+        }
+      ],
+      "collectedFrom": [
+        {
+          "key": "openaire____::9e3be59865b2c1c335d32dae2fe7b254",
+          "value": "Datacite"
+        },
+        {
+          "key": "opendoar____::358aee4cc897452c00244351e4d91f69",
+          "value": "ZENODO"
+        }
+      ],
+      "instances": [
+        {
+          "pids": [
+            {
+              "scheme": "doi",
+              "value": "10.5281/zenodo.20820947"
+            }
+          ],
+          "license": "CC BY",
+          "type": "Report",
+          "urls": [
+            "https://dx.doi.org/10.5281/zenodo.20820947"
+          ],
+          "publicationDate": "2026-06-24",
+          "refereed": "nonPeerReviewed",
+          "hostedBy": {
+            "key": "opendoar____::358aee4cc897452c00244351e4d91f69",
+            "value": "ZENODO"
+          },
+          "collectedFrom": {
+            "key": "openaire____::9e3be59865b2c1c335d32dae2fe7b254",
+            "value": "Datacite"
+          }
+        },
+        {
+          "pids": [
+            {
+              "scheme": "doi",
+              "value": "10.5281/zenodo.20820947"
+            }
+          ],
+          "alternateIdentifiers": [
+            {
+              "scheme": "oai",
+              "value": "oai:zenodo.org:20820947"
+            }
+          ],
+          "license": "CC BY",
+          "accessRight": {
+            "code": "c_abf2",
+            "label": "OPEN",
+            "scheme": "http://vocabularies.coar-repositories.org/documentation/access_rights/",
+            "openAccessRoute": null
+          },
+          "type": "Report",
+          "urls": [
+            "https://zenodo.org/records/20820947",
+            "http://dx.doi.org/10.5281/zenodo.20820947"
+          ],
+          "publicationDate": "2026-06-24",
+          "refereed": "nonPeerReviewed",
+          "hostedBy": {
+            "key": "opendoar____::358aee4cc897452c00244351e4d91f69",
+            "value": "ZENODO"
+          },
+          "collectedFrom": {
+            "key": "opendoar____::358aee4cc897452c00244351e4d91f69",
+            "value": "ZENODO"
+          }
+        },
+        {
+          "pids": [
+            {
+              "scheme": "doi",
+              "value": "10.5281/zenodo.20820946"
+            }
+          ],
+          "license": "CC BY",
+          "type": "Report",
+          "urls": [
+            "https://dx.doi.org/10.5281/zenodo.20820946"
+          ],
+          "publicationDate": "2026-06-24",
+          "refereed": "nonPeerReviewed",
+          "hostedBy": {
+            "key": "opendoar____::358aee4cc897452c00244351e4d91f69",
+            "value": "ZENODO"
+          },
+          "collectedFrom": {
+            "key": "openaire____::9e3be59865b2c1c335d32dae2fe7b254",
+            "value": "Datacite"
+          }
+        }
+      ],
+      "links": [],
+      "otherTitles": null,
+      "inDiamondJournal": null,
+      "green": null,
+      "isGreen": null,
+      "isInDiamondJournal": null
+    },
+    {
+      "authors": [
+        {
+          "id": null,
+          "fullName": "Rahmat Nurjaman",
+          "name": null,
+          "surname": "Rahmat Nurjaman",
+          "rank": 1,
+          "pid": null
+        },
+        {
+          "id": null,
+          "fullName": "Latif karim",
+          "name": null,
+          "surname": "Latif karim",
+          "rank": 2,
+          "pid": null
+        },
+        {
+          "id": null,
+          "fullName": "Marini",
+          "name": null,
+          "surname": "Marini",
+          "rank": 3,
+          "pid": null
+        }
+      ],
+      "openAccessColor": null,
+      "publiclyFunded": null,
+      "eoscIfGuidelines": null,
+      "type": "publication",
+      "language": {
+        "code": "und",
+        "label": "Undetermined"
+      },
+      "countries": null,
+      "subjects": [
+        {
+          "subject": {
+            "scheme": "keyword",
+            "value": "artificial intelligence, public administration, bibliometric analysis."
+          },
+          "provenance": null
+        }
+      ],
+      "mainTitle": "Artificial Intelligence in Public Administration: A Bibliometric Analysis from 2015-2026 Based on Scopus Data",
+      "subTitle": null,
+      "descriptions": [
+        "<jats:p>Background: The rapid advancement of artificial intelligence (AI) has driven a significant transformation in modern public administration practices; however, comprehensive bibliometric mapping focused on the explosive period of the last decade remains highly limited. Objectives: This study aims to analyze the developmental landscape of scientific literature on AI in public administration during the 2015-2025 period, encompassing annual publication trends, geographical and institutional distributions, international collaboration networks, as well as the thematic and conceptual structures dominating academic discourse in this field. Methods: This study employs a quantitative bibliometric approach combined with a systematic literature review based on the PRISMA framework. Data were retrieved from the Scopus database using advanced search queries with the keywords \"artificial intelligence\" AND \"public administration,\" covering publications from 2015 to 2025. Following a rigorous selection process based on inclusion and exclusion criteria, 729 English language journal articles were analyzed using VOSviewer software to generate visualizations of keyword co-occurrence networks, international collaborations, and thematic cluster mapping. Results: The findings indicate significant growth in publications post 2020, with the United States emerging as the dominant contributor. Co-occurrence analysis identified three primary thematic clusters: digital transformation and governance, data-driven approaches for decision-making, and the application of AI in public health, while issues regarding algorithmic ethics and public trust remain underrepresented. Conclusion: AI in public administration is a rapidly evolving field of study that requires a more inclusive, contextual, and research-oriented agenda focused on democratic values and responsible governance.</jats:p>"
+      ],
+      "publicationDate": "2026-06-05",
+      "publisher": "Everant Journals",
+      "embargoEndDate": null,
+      "sources": [
+        "Crossref"
+      ],
+      "formats": null,
+      "contributors": null,
+      "coverages": null,
+      "bestAccessRight": {
+        "code": "c_abf2",
+        "label": "OPEN",
+        "scheme": "http://vocabularies.coar-repositories.org/documentation/access_rights/"
+      },
+      "container": {
+        "name": "INTERNATIONAL JOURNAL OF MULTIDISCIPLINARY RESEARCH AND ANALYSIS",
+        "issnPrinted": "2643-9840",
+        "issnOnline": "2643-9875",
+        "issnLinking": null,
+        "ep": null,
+        "iss": null,
+        "sp": null,
+        "vol": "09",
+        "edition": null,
+        "conferencePlace": null,
+        "conferenceDate": null
+      },
+      "documentationUrls": null,
+      "codeRepositoryUrl": null,
+      "programmingLanguage": null,
+      "contactPeople": null,
+      "contactGroups": null,
+      "tools": null,
+      "size": null,
+      "version": null,
+      "geoLocations": null,
+      "id": "doi_dedup___::f1d8f222f0695870529a4ce2b8d6eef2",
+      "originalIds": [
+        "10.47191/ijmra/v9-i6-01",
+        "50|doiboost____|f1d8f222f0695870529a4ce2b8d6eef2",
+        "50|datacite____::ccb606eb8ce29b7221fd396b7a56b541",
+        "10.5281/zenodo.20506555",
+        "50|od______2659::ccb606eb8ce29b7221fd396b7a56b541",
+        "oai:zenodo.org:20506555",
+        "50|datacite____::f52ce4918991075ccc9ca033c091d2c1",
+        "10.5281/zenodo.20506554"
+      ],
+      "pids": [
+        {
+          "scheme": "doi",
+          "value": "10.47191/ijmra/v9-i6-01"
+        },
+        {
+          "scheme": "doi",
+          "value": "10.5281/zenodo.20506555"
+        },
+        {
+          "scheme": "doi",
+          "value": "10.5281/zenodo.20506554"
+        }
+      ],
+      "dateOfCollection": null,
+      "lastUpdateTimeStamp": null,
+      "indicators": {
+        "citationImpact": {
+          "citationCount": 0.0,
+          "influence": 2.1921431e-09,
+          "popularity": 2.6569356e-09,
+          "impulse": 0.0,
+          "citationClass": "C5",
+          "influenceClass": "C5",
+          "impulseClass": "C5",
+          "popularityClass": "C5"
+        }
+      },
+      "projects": null,
+      "organizations": [
+        {
+          "legalName": "Cenderawasih University",
+          "acronym": "Uncen",
+          "id": "openorgs____::417dccaa6bb8c09c0bf98c687bf32796",
+          "pids": [
+            {
+              "scheme": "ISNI",
+              "value": "0000000403859267"
+            },
+            {
+              "scheme": "wikidata",
+              "value": "Q3130435"
+            },
+            {
+              "scheme": "ROR",
+              "value": "https://ror.org/031bayg24"
+            },
+            {
+              "scheme": "mag_id",
+              "value": "3129799171"
+            },
+            {
+              "scheme": "GRID",
+              "value": "grid.443497.9"
+            },
+            {
+              "scheme": "Wikidata",
+              "value": "Q3130435"
+            },
+            {
+              "scheme": "OrgRef",
+              "value": "5889046"
+            }
+          ]
+        }
+      ],
+      "communities": [
+        {
+          "code": "eosc",
+          "label": "EOSC",
+          "provenance": null
+        }
+      ],
+      "collectedFrom": [
+        {
+          "key": "openaire____::9e3be59865b2c1c335d32dae2fe7b254",
+          "value": "Datacite"
+        },
+        {
+          "key": "opendoar____::358aee4cc897452c00244351e4d91f69",
+          "value": "ZENODO"
+        },
+        {
+          "key": "openaire____::081b82f96300b6a6e3d282bad31cb6e2",
+          "value": "Crossref"
+        }
+      ],
+      "instances": [
+        {
+          "pids": [
+            {
+              "scheme": "doi",
+              "value": "10.47191/ijmra/v9-i6-01"
+            }
+          ],
+          "type": "Article",
+          "urls": [
+            "https://doi.org/10.47191/ijmra/v9-i6-01"
+          ],
+          "publicationDate": "2026-06-05",
+          "refereed": "peerReviewed",
+          "hostedBy": {
+            "key": "issn___print::dd54698f11073794c0bf0f926bf46421",
+            "value": "INTERNATIONAL JOURNAL OF MULTIDISCIPLINARY RESEARCH AND ANALYSIS"
+          },
+          "collectedFrom": {
+            "key": "openaire____::081b82f96300b6a6e3d282bad31cb6e2",
+            "value": "Crossref"
+          }
+        },
+        {
+          "pids": [
+            {
+              "scheme": "doi",
+              "value": "10.5281/zenodo.20506555"
+            }
+          ],
+          "license": "CC BY",
+          "type": "Article",
+          "urls": [
+            "https://dx.doi.org/10.5281/zenodo.20506555"
+          ],
+          "publicationDate": "2026-06-02",
+          "refereed": "nonPeerReviewed",
+          "hostedBy": {
+            "key": "opendoar____::358aee4cc897452c00244351e4d91f69",
+            "value": "ZENODO"
+          },
+          "collectedFrom": {
+            "key": "openaire____::9e3be59865b2c1c335d32dae2fe7b254",
+            "value": "Datacite"
+          }
+        },
+        {
+          "pids": [
+            {
+              "scheme": "doi",
+              "value": "10.5281/zenodo.20506555"
+            }
+          ],
+          "alternateIdentifiers": [
+            {
+              "scheme": "oai",
+              "value": "oai:zenodo.org:20506555"
+            }
+          ],
+          "license": "CC BY",
+          "accessRight": {
+            "code": "c_abf2",
+            "label": "OPEN",
+            "scheme": "http://vocabularies.coar-repositories.org/documentation/access_rights/",
+            "openAccessRoute": null
+          },
+          "type": "Article",
+          "urls": [
+            "https://zenodo.org/records/20506555",
+            "http://dx.doi.org/10.5281/zenodo.20506555"
+          ],
+          "publicationDate": "2026-06-02",
+          "refereed": "nonPeerReviewed",
+          "hostedBy": {
+            "key": "opendoar____::358aee4cc897452c00244351e4d91f69",
+            "value": "ZENODO"
+          },
+          "collectedFrom": {
+            "key": "opendoar____::358aee4cc897452c00244351e4d91f69",
+            "value": "ZENODO"
+          }
+        },
+        {
+          "pids": [
+            {
+              "scheme": "doi",
+              "value": "10.5281/zenodo.20506554"
+            }
+          ],
+          "license": "CC BY",
+          "type": "Article",
+          "urls": [
+            "https://dx.doi.org/10.5281/zenodo.20506554"
+          ],
+          "publicationDate": "2026-06-02",
+          "refereed": "nonPeerReviewed",
+          "hostedBy": {
+            "key": "opendoar____::358aee4cc897452c00244351e4d91f69",
+            "value": "ZENODO"
+          },
+          "collectedFrom": {
+            "key": "openaire____::9e3be59865b2c1c335d32dae2fe7b254",
+            "value": "Datacite"
+          }
+        }
+      ],
+      "links": [],
+      "otherTitles": [
+        "Artificial Intelligence in Public Administration: A Bibliometric Analysis from 2015-2026 Based on Scopus Data"
+      ],
+      "inDiamondJournal": null,
+      "green": null,
+      "isGreen": null,
+      "isInDiamondJournal": null
+    },
+    {
+      "authors": [
+        {
+          "id": "orcid_______::9db2ef82678f5320fa2d64d2c6f61409",
+          "fullName": "Buleiko, Valentyn",
+          "name": "Valentyn",
+          "surname": "Buleiko",
+          "rank": 1,
+          "pid": {
+            "id": {
+              "scheme": "orcid",
+              "value": "0009-0009-4309-870x"
+            },
+            "provenance": null
+          }
+        }
+      ],
+      "openAccessColor": null,
+      "publiclyFunded": false,
+      "eoscIfGuidelines": null,
+      "type": "publication",
+      "language": {
+        "code": "ukr",
+        "label": "Ukrainian"
+      },
+      "countries": null,
+      "subjects": [
+        {
+          "subject": {
+            "scheme": "keyword",
+            "value": "international experience"
+          },
+          "provenance": null
+        },
+        {
+          "subject": {
+            "scheme": "FOS",
+            "value": "05 social sciences"
+          },
+          "provenance": null
+        },
+        {
+          "subject": {
+            "scheme": "keyword",
+            "value": "public administration"
+          },
+          "provenance": null
+        },
+        {
+          "subject": {
+            "scheme": "keyword",
+            "value": "artificial intelligence"
+          },
+          "provenance": null
+        },
+        {
+          "subject": {
+            "scheme": "FOS",
+            "value": "0506 political science"
+          },
+          "provenance": null
+        },
+        {
+          "subject": {
+            "scheme": "keyword",
+            "value": "chat bots"
+          },
+          "provenance": null
+        }
+      ],
+      "mainTitle": "Artificial intelligence implementation strategies in public administration: best practices and challenges",
+      "subTitle": null,
+      "descriptions": [
+        "This article explores the implementation of artificial intelligence in public administration through thelens of strategy, ethics, and public engagement. It reveals how innovations in the field of AI can transformmanagement processes, improving the level of services and simplifying the solution of complex tasks.Prospective directions and potential risks are discussed, with special emphasis on the importance ofan ethical approach and active involvement of citizens in decision–making processes. A critical analysisof current publications is provided, emphasizing the need for a deeper understanding of this dynamicfield. Also, this article examines the international experience of using artificial intelligence in publicadministration, provides examples of such use and a brief analysis. In conclusion, recommendationsare formulated for the development of more effective strategies for the use of AI that can be adaptedat the local and international levels."
+      ],
+      "publicationDate": "2024-06-21",
+      "publisher": "Zenodo",
+      "embargoEndDate": null,
+      "sources": null,
+      "formats": null,
+      "contributors": null,
+      "coverages": null,
+      "bestAccessRight": {
+        "code": "c_abf2",
+        "label": "OPEN",
+        "scheme": "http://vocabularies.coar-repositories.org/documentation/access_rights/"
+      },
+      "container": null,
+      "documentationUrls": null,
+      "codeRepositoryUrl": null,
+      "programmingLanguage": null,
+      "contactPeople": null,
+      "contactGroups": null,
+      "tools": null,
+      "size": null,
+      "version": null,
+      "geoLocations": null,
+      "id": "doi_dedup___::89d55ce4fb37a378debf82718528c8a8",
+      "originalIds": [
+        "50|datacite____::89d55ce4fb37a378debf82718528c8a8",
+        "10.5281/zenodo.12208290",
+        "50|datacite____::fda73fea7907b9d62e1a962511a0091c",
+        "10.5281/zenodo.12208291",
+        "oai:zenodo.org:12208291",
+        "50|od______2659::fda73fea7907b9d62e1a962511a0091c"
+      ],
+      "pids": [
+        {
+          "scheme": "doi",
+          "value": "10.5281/zenodo.12208290"
+        },
+        {
+          "scheme": "doi",
+          "value": "10.5281/zenodo.12208291"
+        }
+      ],
+      "dateOfCollection": null,
+      "lastUpdateTimeStamp": null,
+      "indicators": {
+        "citationImpact": {
+          "citationCount": 0.0,
+          "influence": 2.1921431e-09,
+          "popularity": 1.9795807e-09,
+          "impulse": 0.0,
+          "citationClass": "C5",
+          "influenceClass": "C5",
+          "impulseClass": "C5",
+          "popularityClass": "C5"
+        }
+      },
+      "projects": null,
+      "organizations": null,
+      "communities": [
+        {
+          "code": "eosc",
+          "label": "EOSC",
+          "provenance": null
+        }
+      ],
+      "collectedFrom": [
+        {
+          "key": "openaire____::9e3be59865b2c1c335d32dae2fe7b254",
+          "value": "Datacite"
+        },
+        {
+          "key": "opendoar____::358aee4cc897452c00244351e4d91f69",
+          "value": "ZENODO"
+        }
+      ],
+      "instances": [
+        {
+          "pids": [
+            {
+              "scheme": "doi",
+              "value": "10.5281/zenodo.12208290"
+            }
+          ],
+          "license": "CC BY",
+          "type": "Article",
+          "urls": [
+            "https://dx.doi.org/10.5281/zenodo.12208290"
+          ],
+          "publicationDate": "2024-06-21",
+          "refereed": "nonPeerReviewed",
+          "hostedBy": {
+            "key": "opendoar____::358aee4cc897452c00244351e4d91f69",
+            "value": "ZENODO"
+          },
+          "collectedFrom": {
+            "key": "openaire____::9e3be59865b2c1c335d32dae2fe7b254",
+            "value": "Datacite"
+          }
+        },
+        {
+          "pids": [
+            {
+              "scheme": "doi",
+              "value": "10.5281/zenodo.12208291"
+            }
+          ],
+          "license": "CC BY",
+          "type": "Article",
+          "urls": [
+            "https://dx.doi.org/10.5281/zenodo.12208291"
+          ],
+          "publicationDate": "2024-06-21",
+          "refereed": "nonPeerReviewed",
+          "hostedBy": {
+            "key": "opendoar____::358aee4cc897452c00244351e4d91f69",
+            "value": "ZENODO"
+          },
+          "collectedFrom": {
+            "key": "openaire____::9e3be59865b2c1c335d32dae2fe7b254",
+            "value": "Datacite"
+          }
+        },
+        {
+          "pids": [
+            {
+              "scheme": "doi",
+              "value": "10.5281/zenodo.12208291"
+            }
+          ],
+          "alternateIdentifiers": [
+            {
+              "scheme": "oai",
+              "value": "oai:zenodo.org:12208291"
+            }
+          ],
+          "license": "CC BY",
+          "accessRight": {
+            "code": "c_abf2",
+            "label": "OPEN",
+            "scheme": "http://vocabularies.coar-repositories.org/documentation/access_rights/",
+            "openAccessRoute": null
+          },
+          "type": "Article",
+          "urls": [
+            "http://dx.doi.org/10.5281/zenodo.12208291",
+            "https://zenodo.org/records/12208291"
+          ],
+          "publicationDate": "2024-06-21",
+          "refereed": "nonPeerReviewed",
+          "hostedBy": {
+            "key": "opendoar____::358aee4cc897452c00244351e4d91f69",
+            "value": "ZENODO"
+          },
+          "collectedFrom": {
+            "key": "opendoar____::358aee4cc897452c00244351e4d91f69",
+            "value": "ZENODO"
+          }
+        }
+      ],
+      "links": [],
+      "otherTitles": null,
+      "inDiamondJournal": false,
+      "green": true,
+      "isGreen": true,
+      "isInDiamondJournal": false
+    },
+    {
+      "authors": [
+        {
+          "id": null,
+          "fullName": "CHANGKUI LI",
+          "name": "CHANGKUI",
+          "surname": "LI",
+          "rank": 1,
+          "pid": {
+            "id": {
+              "scheme": "orcid_pending",
+              "value": "0000-0001-7446-0198"
+            },
+            "provenance": null
+          }
+        }
+      ],
+      "openAccessColor": "hybrid",
+      "publiclyFunded": false,
+      "eoscIfGuidelines": null,
+      "type": "publication",
+      "language": {
+        "code": "und",
+        "label": "Undetermined"
+      },
+      "countries": null,
+      "subjects": [
+        {
+          "subject": {
+            "scheme": "FOS",
+            "value": "05 social sciences"
+          },
+          "provenance": null
+        },
+        {
+          "subject": {
+            "scheme": "FOS",
+            "value": "0506 political science"
+          },
+          "provenance": null
+        }
+      ],
+      "mainTitle": "AI-Driven Governance: Enhancing Transparency and Accountability in Public Administration",
+      "subTitle": null,
+      "descriptions": [
+        "<jats:p>Artificial Intelligence (AI) is transforming public administration by improving efficiency, enhancing transparency, and facilitating data-driven decision-making. This paper explores the integration of AI in government decision-making, examining its applications, challenges, and policy recommendations. The study highlights the role of AI in policy analysis, administrative efficiency, financial management, and public participation. Key challenges such as algorithmic bias, data privacy concerns, explainability issues, and regulatory gaps are discussed. The paper proposes a set of policy recommendations, including the establishment of AI ethics councils, implementation of explainability standards, enhancement of public AI literacy, and the creation of AI transparency laws. Future research should focus on hybrid human-machine governance models to ensure AI adoption aligns with democratic principles and accountability standards. Ultimately, responsible AI implementation can democratize governance, increase public trust, and lead to more effective and transparent public administration.</jats:p>"
+      ],
+      "publicationDate": "2025-02-20",
+      "publisher": "Creative Publishing Co., Limited",
+      "embargoEndDate": null,
+      "sources": [
+        "Crossref"
+      ],
+      "formats": null,
+      "contributors": null,
+      "coverages": null,
+      "bestAccessRight": {
+        "code": "c_abf2",
+        "label": "OPEN",
+        "scheme": "http://vocabularies.coar-repositories.org/documentation/access_rights/"
+      },
+      "container": {
+        "name": "Digital Society &amp; Virtual Governance",
+        "issnPrinted": "3079-7632",
+        "issnOnline": "3079-7624",
+        "issnLinking": null,
+        "ep": "16",
+        "iss": null,
+        "sp": "1",
+        "vol": "1",
+        "edition": null,
+        "conferencePlace": null,
+        "conferenceDate": null
+      },
+      "documentationUrls": null,
+      "codeRepositoryUrl": null,
+      "programmingLanguage": null,
+      "contactPeople": null,
+      "contactGroups": null,
+      "tools": null,
+      "size": null,
+      "version": null,
+      "geoLocations": null,
+      "id": "doi_________::bdb247161edaa44c1e77e3c6d0570205",
+      "originalIds": [
+        "10.6914/dsvg.010101",
+        "50|doiboost____|bdb247161edaa44c1e77e3c6d0570205"
+      ],
+      "pids": [
+        {
+          "scheme": "doi",
+          "value": "10.6914/dsvg.010101"
+        }
+      ],
+      "dateOfCollection": null,
+      "lastUpdateTimeStamp": null,
+      "indicators": {
+        "citationImpact": {
+          "citationCount": 6.0,
+          "influence": 2.353234e-09,
+          "popularity": 6.1889516e-09,
+          "impulse": 6.0,
+          "citationClass": "C5",
+          "influenceClass": "C5",
+          "impulseClass": "C4",
+          "popularityClass": "C4"
+        }
+      },
+      "projects": null,
+      "organizations": null,
+      "communities": null,
+      "collectedFrom": [
+        {
+          "key": "openaire____::081b82f96300b6a6e3d282bad31cb6e2",
+          "value": "Crossref"
+        }
+      ],
+      "instances": [
+        {
+          "pids": [
+            {
+              "scheme": "doi",
+              "value": "10.6914/dsvg.010101"
+            }
+          ],
+          "license": "CC BY NC ND",
+          "accessRight": {
+            "code": "c_abf2",
+            "label": "OPEN",
+            "scheme": "http://vocabularies.coar-repositories.org/documentation/access_rights/",
+            "openAccessRoute": "hybrid"
+          },
+          "type": "Article",
+          "urls": [
+            "https://doi.org/10.6914/dsvg.010101"
+          ],
+          "publicationDate": "2025-02-20",
+          "refereed": "peerReviewed",
+          "hostedBy": {
+            "key": "issn___print::ecc7c417108f1f78a1355d6224c28c33",
+            "value": "Digital Society & Virtual Governance"
+          },
+          "collectedFrom": {
+            "key": "openaire____::081b82f96300b6a6e3d282bad31cb6e2",
+            "value": "Crossref"
+          }
+        }
+      ],
+      "links": null,
+      "otherTitles": null,
+      "inDiamondJournal": false,
+      "green": false,
+      "isGreen": false,
+      "isInDiamondJournal": false
+    },
+    {
+      "authors": [
+        {
+          "id": null,
+          "fullName": "Jorge Francisco Aguirre-Sala",
+          "name": "Jorge Francisco",
+          "surname": "Aguirre-Sala",
+          "rank": 1,
+          "pid": null
+        }
+      ],
+      "openAccessColor": "gold",
+      "publiclyFunded": false,
+      "eoscIfGuidelines": null,
+      "type": "publication",
+      "language": {
+        "code": "und",
+        "label": "Undetermined"
+      },
+      "countries": null,
+      "subjects": [
+        {
+          "subject": {
+            "scheme": "FOS",
+            "value": "05 social sciences"
+          },
+          "provenance": null
+        },
+        {
+          "subject": {
+            "scheme": "FOS",
+            "value": "0506 political science"
+          },
+          "provenance": null
+        }
+      ],
+      "mainTitle": "The inclusion and participation of actors involved in artificial intelligence governance applied to public administrative systems and procedures",
+      "subTitle": null,
+      "descriptions": [
+        "<jats:p>The primary objective was to build a model that complements the provisions of the recent European Union AI regulation, the National Institute of Standards and Technology (NIST) Artificial Intelligence Risk Management Framework—which operationalizes the US President’s Executive Order 14110—and the first international standard for the Artificial Intelligence Management Systems (ISO/IEC 42001:2023) of the International Standardization Organization (ISO). This objective was a priority because Responsibility Articles 28 and 57 of the recent European Union regulations have set a deadline of August 2025 and August 2026 for designating an authority responsible for evaluations and testing before artificial intelligence (AI) systems are put into service. The previous objective analyzes the above regulations and provisions from the perspective of AI governance (AIG). That is, the approach seeks to balance the empowerment of algorithms in public administration with the citizen aspiration of empowerment. The method analytically reviews the stages and actions of an AI system to infer the design and development of the action and responsibilities of the actors involved in the AIG process from end to end. The results show a general AIG model for public administration that uses Artificial Intelligence before, during, and after its complete life cycle. The conclusions demand a holistic vision that includes both social and technical infrastructure.</jats:p>"
+      ],
+      "publicationDate": "2025-10-28",
+      "publisher": "Frontiers Media SA",
+      "embargoEndDate": null,
+      "sources": [
+        "Crossref"
+      ],
+      "formats": null,
+      "contributors": null,
+      "coverages": null,
+      "bestAccessRight": {
+        "code": "c_abf2",
+        "label": "OPEN",
+        "scheme": "http://vocabularies.coar-repositories.org/documentation/access_rights/"
+      },
+      "container": {
+        "name": "Frontiers in Political Science",
+        "issnPrinted": null,
+        "issnOnline": "2673-3145",
+        "issnLinking": null,
+        "ep": null,
+        "iss": null,
+        "sp": null,
+        "vol": "7",
+        "edition": null,
+        "conferencePlace": null,
+        "conferenceDate": null
+      },
+      "documentationUrls": null,
+      "codeRepositoryUrl": null,
+      "programmingLanguage": null,
+      "contactPeople": null,
+      "contactGroups": null,
+      "tools": null,
+      "size": null,
+      "version": null,
+      "geoLocations": null,
+      "id": "doi_________::b42c0e1cad56a2a72db0c9482af74a31",
+      "originalIds": [
+        "10.3389/fpos.2025.1570384",
+        "50|doiboost____|b42c0e1cad56a2a72db0c9482af74a31"
+      ],
+      "pids": [
+        {
+          "scheme": "doi",
+          "value": "10.3389/fpos.2025.1570384"
+        }
+      ],
+      "dateOfCollection": null,
+      "lastUpdateTimeStamp": null,
+      "indicators": {
+        "citationImpact": {
+          "citationCount": 0.0,
+          "influence": 2.1921431e-09,
+          "popularity": 2.2912217e-09,
+          "impulse": 0.0,
+          "citationClass": "C5",
+          "influenceClass": "C5",
+          "impulseClass": "C5",
+          "popularityClass": "C5"
+        }
+      },
+      "projects": null,
+      "organizations": [
+        {
+          "legalName": "Universidad Autónoma de Nuevo León",
+          "acronym": "UANL",
+          "id": "openorgs____::177aa51fef4c09de2c4920fcfc2a9168",
+          "pids": [
+            {
+              "scheme": "ISNI",
+              "value": "0000000122030321"
+            },
+            {
+              "scheme": "OrgRef",
+              "value": "1688989"
+            },
+            {
+              "scheme": "GRID",
+              "value": "grid.411455.0"
+            },
+            {
+              "scheme": "fundref",
+              "value": "501100004685"
+            },
+            {
+              "scheme": "mag_id",
+              "value": "169046204"
+            },
+            {
+              "scheme": "PIC",
+              "value": "998351743"
+            },
+            {
+              "scheme": "Wikidata",
+              "value": "Q29716"
+            },
+            {
+              "scheme": "wikidata",
+              "value": "Q29716"
+            },
+            {
+              "scheme": "ROR",
+              "value": "https://ror.org/01fh86n78"
+            },
+            {
+              "scheme": "FundRef",
+              "value": "501100004685"
+            }
+          ]
+        },
+        {
+          "legalName": "Instituto de Investigaciones Sociales",
+          "acronym": "IINSO",
+          "id": "pending_org_::ceb09cd20bb5f431367c50eac820dffc",
+          "pids": [
+            {
+              "scheme": "ROR",
+              "value": "https://ror.org/02e6ysw16"
+            }
+          ]
+        },
+        {
+          "legalName": "Facultad de Filosofía y Letras (UBA)",
+          "acronym": "Facultad de Filosofía y Letras (UBA)",
+          "id": "pending_org_::f644ff0b85e4f7d391bfb2e2abe54601",
+          "pids": null
+        }
+      ],
+      "communities": null,
+      "collectedFrom": [
+        {
+          "key": "openaire____::081b82f96300b6a6e3d282bad31cb6e2",
+          "value": "Crossref"
+        }
+      ],
+      "instances": [
+        {
+          "pids": [
+            {
+              "scheme": "doi",
+              "value": "10.3389/fpos.2025.1570384"
+            }
+          ],
+          "license": "CC BY",
+          "accessRight": {
+            "code": "c_abf2",
+            "label": "OPEN",
+            "scheme": "http://vocabularies.coar-repositories.org/documentation/access_rights/",
+            "openAccessRoute": "gold"
+          },
+          "type": "Article",
+          "urls": [
+            "https://doi.org/10.3389/fpos.2025.1570384"
+          ],
+          "publicationDate": "2025-10-28",
+          "refereed": "peerReviewed",
+          "hostedBy": {
+            "key": "doajarticles::588fc0f98218e9f29a0dabe1182851c4",
+            "value": "Frontiers in Political Science"
+          },
+          "collectedFrom": {
+            "key": "openaire____::081b82f96300b6a6e3d282bad31cb6e2",
+            "value": "Crossref"
+          }
+        }
+      ],
+      "links": [],
+      "otherTitles": null,
+      "inDiamondJournal": false,
+      "green": false,
+      "isGreen": false,
+      "isInDiamondJournal": false
+    }
+  ],
+  "attribution": {
+    "source": "OpenAIRE Graph",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "dataset_doi": "https://doi.org/10.5281/zenodo.3516917",
+    "changes": [
+      "query-filtered and type-stratified selection",
+      "selected metadata fields normalized into an evidence ledger",
+      "HTML markup removed from descriptions for display",
+      "provenance pointers and value hashes added"
+    ]
+  }
+}

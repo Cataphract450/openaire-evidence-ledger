@@ -1,0 +1,13 @@
+id = "responsible-ai-public-administration"
+question = "Which open research outputs published since 2021 can help a public-sector innovation officer scope responsible AI in public administration, and which records are sufficiently documented for follow-up?"
+search = '"artificial intelligence" AND "public administration" AND ("ethics" OR "risk" OR "responsible")'
+types = ["publication", "dataset", "software"]
+from_publication_year = 2021
+access_rights = ["Open Access", "Open Source"]
+sort_by = "relevance DESC"
+page_size = 12
+max_records = 8
+
+[review]
+required_fields = ["pid", "public_url", "license", "provenance", "description"]
+default_decision = "pending"

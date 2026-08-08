@@ -1,0 +1,386 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/Cataphract450/openaire-evidence-ledger/main/schema/evidence-pack.schema.json",
+  "title": "OpenAIRE Evidence Pack",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "generated_at",
+    "status",
+    "question",
+    "api",
+    "mcp",
+    "records",
+    "warnings"
+  ],
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "generated_at": {"type": "string", "format": "date-time"},
+    "status": {"enum": ["draft", "released"]},
+    "question": {"$ref": "#/$defs/question"},
+    "api": {"$ref": "#/$defs/api"},
+    "mcp": {"$ref": "#/$defs/mcp"},
+    "records": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"$ref": "#/$defs/record"}
+    },
+    "warnings": {"type": "array", "items": {"type": "string", "minLength": 1}}
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "question": {
+      "type": "object",
+      "required": [
+        "id",
+        "question",
+        "search",
+        "types",
+        "from_publication_year",
+        "access_rights",
+        "sort_by",
+        "page_size",
+        "max_records",
+        "required_fields",
+        "default_decision"
+      ],
+      "properties": {
+        "id": {"type": "string", "minLength": 1},
+        "question": {"type": "string", "minLength": 1},
+        "search": {"type": "string", "minLength": 1},
+        "types": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"enum": ["publication", "dataset", "software", "other"]},
+          "uniqueItems": true
+        },
+        "from_publication_year": {"type": "integer", "minimum": 1},
+        "access_rights": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+        "sort_by": {"type": "string", "minLength": 1},
+        "page_size": {"type": "integer", "minimum": 1, "maximum": 100},
+        "max_records": {"type": "integer", "minimum": 1},
+        "required_fields": {
+          "type": "array",
+          "items": {"enum": ["pid", "public_url", "license", "provenance", "description"]},
+          "uniqueItems": true
+        },
+        "default_decision": {"const": "pending"}
+      },
+      "additionalProperties": false
+    },
+    "api": {
+      "type": "object",
+      "required": [
+        "version",
+        "base_url",
+        "source_retrieved_at",
+        "search",
+        "searches",
+        "hydrated_record_count",
+        "snapshot_sha256",
+        "attribution"
+      ],
+      "properties": {
+        "version": {"const": "v3"},
+        "base_url": {"const": "https://api.openaire.eu/graph/v3"},
+        "source_retrieved_at": {"type": "string", "format": "date-time"},
+        "search": {"$ref": "#/$defs/search"},
+        "searches": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"$ref": "#/$defs/search"}
+        },
+        "hydrated_record_count": {"type": "integer", "minimum": 1},
+        "snapshot_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+        "attribution": {
+          "type": "object",
+          "required": ["source", "license", "license_url", "dataset_doi", "changes"],
+          "properties": {
+            "source": {"const": "OpenAIRE Graph"},
+            "license": {"const": "CC BY 4.0"},
+            "license_url": {"const": "https://creativecommons.org/licenses/by/4.0/"},
+            "dataset_doi": {"const": "https://doi.org/10.5281/zenodo.3516917"},
+            "changes": {
+              "type": "array",
+              "minItems": 1,
+              "items": {"type": "string", "minLength": 1}
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "search": {
+      "type": "object",
+      "required": ["request_url", "elapsed_ms", "header"],
+      "properties": {
+        "scope": {"type": "string", "minLength": 1},
+        "request_url": {
+          "type": "string",
+          "pattern": "^https://api\\.openaire\\.eu/graph/v3/research-products\\?"
+        },
+        "elapsed_ms": {"type": "integer", "minimum": 0},
+        "header": {
+          "type": "object",
+          "required": ["numFound"],
+          "properties": {
+            "numFound": {"type": "integer", "minimum": 0},
+            "maxScore": {"type": "number"},
+            "queryTime": {"type": "integer", "minimum": 0},
+            "page": {"type": "integer", "minimum": 1},
+            "pageSize": {"type": "integer", "minimum": 1, "maximum": 100}
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "mcp": {
+      "type": "object",
+      "required": [
+        "status",
+        "server",
+        "tools",
+        "calls",
+        "verified_candidate_ids",
+        "rejected_candidate_count",
+        "note"
+      ],
+      "properties": {
+        "status": {
+          "enum": ["not_run", "verified", "completed_without_verified_ids"]
+        },
+        "server": {"enum": ["Alien AI Gateway", null]},
+        "tools": {
+          "type": "array",
+          "items": {"type": "string", "pattern": "^[A-Za-z0-9_.:-]{1,128}$"},
+          "uniqueItems": true
+        },
+        "calls": {"type": "array", "items": {"$ref": "#/$defs/mcpCall"}},
+        "verified_candidate_ids": {
+          "type": "array",
+          "items": {"type": "string"},
+          "uniqueItems": true
+        },
+        "rejected_candidate_count": {"type": "integer", "minimum": 0},
+        "note": {"type": "string", "minLength": 1}
+      },
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {"properties": {"status": {"const": "not_run"}}},
+          "then": {
+            "properties": {
+              "server": {"type": "null"},
+              "tools": {"maxItems": 0},
+              "calls": {"maxItems": 0},
+              "verified_candidate_ids": {"maxItems": 0},
+              "rejected_candidate_count": {"const": 0}
+            }
+          }
+        },
+        {
+          "if": {"properties": {"status": {"const": "verified"}}},
+          "then": {
+            "properties": {
+              "server": {"const": "Alien AI Gateway"},
+              "tools": {"minItems": 1},
+              "calls": {"minItems": 1},
+              "verified_candidate_ids": {"minItems": 1}
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {"status": {"const": "completed_without_verified_ids"}}
+          },
+          "then": {
+            "properties": {
+              "server": {"const": "Alien AI Gateway"},
+              "tools": {"minItems": 1},
+              "calls": {"minItems": 1},
+              "verified_candidate_ids": {"maxItems": 0}
+            }
+          }
+        }
+      ]
+    },
+    "mcpCall": {
+      "type": "object",
+      "required": [
+        "tool",
+        "arguments",
+        "verified_record_ids",
+        "rejected_candidate_count",
+        "latency_ms",
+        "error_present"
+      ],
+      "properties": {
+        "tool": {"type": "string", "pattern": "^[A-Za-z0-9_.:-]{1,128}$"},
+        "arguments": {"$ref": "#/$defs/mcpArgumentSummary"},
+        "verified_record_ids": {
+          "type": "array",
+          "items": {"type": "string"},
+          "uniqueItems": true
+        },
+        "rejected_candidate_count": {"type": "integer", "minimum": 0},
+        "latency_ms": {"type": ["number", "null"], "minimum": 0},
+        "error_present": {"type": "boolean"}
+      },
+      "additionalProperties": false
+    },
+    "mcpArgumentSummary": {
+      "type": "object",
+      "required": ["safe_values", "redacted_argument_count", "total_argument_count"],
+      "properties": {
+        "safe_values": {
+          "type": "object",
+          "properties": {
+            "limit": {"type": "number", "minimum": 0},
+            "max_results": {"type": "number", "minimum": 0},
+            "page": {"type": "number", "minimum": 0},
+            "page_size": {"type": "number", "minimum": 0},
+            "include_stats": {"type": "boolean"},
+            "open_access_only": {"type": "boolean"},
+            "type": {"enum": ["publication", "dataset", "software", "other"]},
+            "sort_direction": {"enum": ["ASC", "DESC", "asc", "desc"]}
+          },
+          "additionalProperties": false
+        },
+        "redacted_argument_count": {"type": "integer", "minimum": 0},
+        "total_argument_count": {"type": "integer", "minimum": 0}
+      },
+      "additionalProperties": false
+    },
+    "record": {
+      "type": "object",
+      "required": [
+        "record_id",
+        "product_type",
+        "title",
+        "publication_date",
+        "pids",
+        "public_urls",
+        "licenses",
+        "provenance_sources",
+        "description",
+        "authors",
+        "organizations",
+        "projects",
+        "access_right",
+        "citation_count",
+        "evidence",
+        "missing_required",
+        "ready_for_follow_up",
+        "decision",
+        "review_note"
+      ],
+      "properties": {
+        "record_id": {"type": "string", "minLength": 1},
+        "product_type": {
+          "type": ["string", "null"],
+          "enum": ["publication", "dataset", "software", "other", null]
+        },
+        "title": {"type": ["string", "null"]},
+        "publication_date": {
+          "type": ["string", "null"],
+          "pattern": "^[0-9]{4}(?:-[0-9]{2}(?:-[0-9]{2})?)?$"
+        },
+        "pids": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["scheme", "value"],
+            "properties": {
+              "scheme": {"type": "string"},
+              "value": {"type": "string", "minLength": 1}
+            },
+            "additionalProperties": false
+          }
+        },
+        "public_urls": {"type": "array", "items": {"type": "string", "format": "uri"}},
+        "licenses": {"type": "array", "items": {"type": "string"}},
+        "provenance_sources": {"type": "array", "items": {"type": "string"}},
+        "description": {"type": ["string", "null"]},
+        "authors": {"type": "array", "items": {"type": "string"}},
+        "organizations": {
+          "type": "array",
+          "items": {"$ref": "#/$defs/organization"}
+        },
+        "projects": {"type": "array", "items": {"$ref": "#/$defs/project"}},
+        "access_right": {"type": ["string", "null"]},
+        "citation_count": {"type": ["number", "null"]},
+        "evidence": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/claim"}},
+        "missing_required": {
+          "type": "array",
+          "items": {"enum": ["pid", "public_url", "license", "provenance", "description"]},
+          "uniqueItems": true
+        },
+        "ready_for_follow_up": {"type": "boolean"},
+        "decision": {"enum": ["pending", "accepted", "rejected"]},
+        "review_note": {"type": "string"}
+      },
+      "allOf": [
+        {
+          "if": {"properties": {"decision": {"enum": ["accepted", "rejected"]}}},
+          "then": {"properties": {"review_note": {"minLength": 1}}}
+        }
+      ],
+      "additionalProperties": false
+    },
+    "organization": {
+      "type": "object",
+      "required": ["id", "legal_name", "ror"],
+      "properties": {
+        "id": {"type": ["string", "null"]},
+        "legal_name": {"type": ["string", "null"]},
+        "ror": {"type": "array", "items": {"type": "string"}}
+      },
+      "additionalProperties": false
+    },
+    "project": {
+      "type": "object",
+      "required": ["id", "code", "acronym", "title", "funder"],
+      "properties": {
+        "id": {"type": ["string", "null"]},
+        "code": {"type": ["string", "null"]},
+        "acronym": {"type": ["string", "null"]},
+        "title": {"type": ["string", "null"]},
+        "funder": {"type": ["string", "null"]}
+      },
+      "additionalProperties": false
+    },
+    "claim": {
+      "type": "object",
+      "required": [
+        "claim_id",
+        "record_id",
+        "field",
+        "json_pointer",
+        "value",
+        "value_sha256",
+        "source_url",
+        "retrieved_at",
+        "kind",
+        "normalization"
+      ],
+      "properties": {
+        "claim_id": {"type": "string", "pattern": "^[a-f0-9]{20}$"},
+        "record_id": {"type": "string", "minLength": 1},
+        "field": {"type": "string", "minLength": 1},
+        "json_pointer": {"type": "string", "pattern": "^/"},
+        "value": {},
+        "value_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+        "source_url": {
+          "type": "string",
+          "pattern": "^https://api\\.openaire\\.eu/graph/v3/research-products/"
+        },
+        "retrieved_at": {"type": "string", "format": "date-time"},
+        "kind": {"const": "graph_fact"},
+        "normalization": {"enum": ["identity", "selected_fields", "html_to_text", "numeric_cast"]}
+      },
+      "additionalProperties": false
+    }
+  }
+}

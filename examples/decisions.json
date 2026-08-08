@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "decisions": {
+    "doi_dedup___::2108ea04f779cca4f802a08edbf520c5": {
+      "decision": "rejected",
+      "note": "Title is relevant, but the OpenAIRE record has no description, so its content cannot be assessed from the available evidence."
+    },
+    "475c1990cbb2::e9c4cfa6854d6bcc85b1b5b5e0da3e27": {
+      "decision": "accepted",
+      "note": "Official Quebec public-administration AI dataset; accepted for follow-up while the missing PID and licence remain explicit metadata gaps."
+    },
+    "doi_dedup___::8b40365f245ae18f15324887a4fc533a": {
+      "decision": "accepted",
+      "note": "Directly relevant case study of AI readiness in Russian public administration with complete configured metadata."
+    },
+    "doi_dedup___::9afdd64526b5c8608642ee1ec705cbe7": {
+      "decision": "rejected",
+      "note": "This self-published framework is not clearly an official Government of Bangladesh source; exclude it to avoid implying official status."
+    },
+    "doi_dedup___::f1d8f222f0695870529a4ce2b8d6eef2": {
+      "decision": "accepted",
+      "note": "Relevant bibliometric mapping; retain with caution because the title says 2015-2026 while the description states 2015-2025."
+    },
+    "doi_dedup___::89d55ce4fb37a378debf82718528c8a8": {
+      "decision": "accepted",
+      "note": "Directly addresses implementation strategies, ethics and public engagement in public administration."
+    },
+    "doi_________::bdb247161edaa44c1e77e3c6d0570205": {
+      "decision": "rejected",
+      "note": "Broad governance essay with unclear methodology and limited evidence detail for this decision-oriented shortlist."
+    },
+    "doi_________::b42c0e1cad56a2a72db0c9482af74a31": {
+      "decision": "accepted",
+      "note": "Directly addresses stakeholder participation in public-sector AI governance and relates EU, NIST and ISO governance frameworks."
+    }
+  }
+}

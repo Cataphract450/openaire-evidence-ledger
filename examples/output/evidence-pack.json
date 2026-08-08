@@ -1,0 +1,2289 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-08-08T19:34:45.249367+00:00",
+  "status": "released",
+  "question": {
+    "id": "responsible-ai-public-administration",
+    "question": "Which open research outputs published since 2021 can help a public-sector innovation officer scope responsible AI in public administration, and which records are sufficiently documented for follow-up?",
+    "search": "\"artificial intelligence\" AND \"public administration\" AND (\"ethics\" OR \"risk\" OR \"responsible\")",
+    "types": [
+      "publication",
+      "dataset",
+      "software"
+    ],
+    "from_publication_year": 2021,
+    "access_rights": [
+      "Open Access",
+      "Open Source"
+    ],
+    "sort_by": "relevance DESC",
+    "page_size": 12,
+    "max_records": 8,
+    "required_fields": [
+      "pid",
+      "public_url",
+      "license",
+      "provenance",
+      "description"
+    ],
+    "default_decision": "pending"
+  },
+  "api": {
+    "version": "v3",
+    "base_url": "https://api.openaire.eu/graph/v3",
+    "source_retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+    "search": {
+      "request_url": "https://api.openaire.eu/graph/v3/research-products?search=%22artificial+intelligence%22+AND+%22public+administration%22+AND+%28%22ethics%22+OR+%22risk%22+OR+%22responsible%22%29&type=%28%22publication%22+OR+%22dataset%22+OR+%22software%22%29&fromPublicationYear=2021&accessRightLabel=%28%22Open+Access%22+OR+%22Open+Source%22%29&sortBy=relevance+DESC&pageSize=12",
+      "elapsed_ms": 3147,
+      "header": {
+        "numFound": 338,
+        "maxScore": 15.722548,
+        "queryTime": 1210,
+        "page": 1,
+        "pageSize": 12
+      }
+    },
+    "searches": [
+      {
+        "scope": "combined",
+        "request_url": "https://api.openaire.eu/graph/v3/research-products?search=%22artificial+intelligence%22+AND+%22public+administration%22+AND+%28%22ethics%22+OR+%22risk%22+OR+%22responsible%22%29&type=%28%22publication%22+OR+%22dataset%22+OR+%22software%22%29&fromPublicationYear=2021&accessRightLabel=%28%22Open+Access%22+OR+%22Open+Source%22%29&sortBy=relevance+DESC&pageSize=12",
+        "elapsed_ms": 3147,
+        "header": {
+          "numFound": 338,
+          "maxScore": 15.722548,
+          "queryTime": 1210,
+          "page": 1,
+          "pageSize": 12
+        }
+      },
+      {
+        "scope": "type:publication",
+        "request_url": "https://api.openaire.eu/graph/v3/research-products?search=%22artificial+intelligence%22+AND+%22public+administration%22+AND+%28%22ethics%22+OR+%22risk%22+OR+%22responsible%22%29&type=publication&fromPublicationYear=2021&accessRightLabel=%28%22Open+Access%22+OR+%22Open+Source%22%29&sortBy=relevance+DESC&pageSize=12",
+        "elapsed_ms": 2467,
+        "header": {
+          "numFound": 337,
+          "maxScore": 15.722548,
+          "queryTime": 1116,
+          "page": 1,
+          "pageSize": 12
+        }
+      },
+      {
+        "scope": "type:dataset",
+        "request_url": "https://api.openaire.eu/graph/v3/research-products?search=%22artificial+intelligence%22+AND+%22public+administration%22+AND+%28%22ethics%22+OR+%22risk%22+OR+%22responsible%22%29&type=dataset&fromPublicationYear=2021&accessRightLabel=%28%22Open+Access%22+OR+%22Open+Source%22%29&sortBy=relevance+DESC&pageSize=12",
+        "elapsed_ms": 2114,
+        "header": {
+          "numFound": 1,
+          "maxScore": 4.55738,
+          "queryTime": 1073,
+          "page": 1,
+          "pageSize": 12
+        }
+      },
+      {
+        "scope": "type:software",
+        "request_url": "https://api.openaire.eu/graph/v3/research-products?search=%22artificial+intelligence%22+AND+%22public+administration%22+AND+%28%22ethics%22+OR+%22risk%22+OR+%22responsible%22%29&type=software&fromPublicationYear=2021&accessRightLabel=%28%22Open+Access%22+OR+%22Open+Source%22%29&sortBy=relevance+DESC&pageSize=12",
+        "elapsed_ms": 1449,
+        "header": {
+          "numFound": 0,
+          "maxScore": 0.0,
+          "queryTime": 529,
+          "page": 1,
+          "pageSize": 12
+        }
+      }
+    ],
+    "hydrated_record_count": 8,
+    "snapshot_sha256": "0ac1e86133331a5cd40e8b18b4b2b958f957fa872d09c5f6e1812ec2ee7eea4f",
+    "attribution": {
+      "source": "OpenAIRE Graph",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "dataset_doi": "https://doi.org/10.5281/zenodo.3516917",
+      "changes": [
+        "query-filtered and type-stratified selection",
+        "selected metadata fields normalized into an evidence ledger",
+        "HTML markup removed from descriptions for display",
+        "provenance pointers and value hashes added"
+      ]
+    }
+  },
+  "mcp": {
+    "status": "not_run",
+    "server": null,
+    "tools": [],
+    "calls": [],
+    "verified_candidate_ids": [],
+    "rejected_candidate_count": 0,
+    "note": "Alien AI Gateway access has not been received yet. No MCP tool names or results are invented; a real tools/list trace will replace this marker."
+  },
+  "records": [
+    {
+      "record_id": "doi_dedup___::2108ea04f779cca4f802a08edbf520c5",
+      "product_type": "publication",
+      "title": "Artificial Intelligence and the Future of Public Administration: Navigating Ethics, Efficiency, and Democratic Accountability in Algorithmic Governance",
+      "publication_date": "2025-09-16",
+      "pids": [
+        {
+          "scheme": "doi",
+          "value": "10.5281/zenodo.17136454"
+        },
+        {
+          "scheme": "doi",
+          "value": "10.5281/zenodo.17136453"
+        }
+      ],
+      "public_urls": [
+        "https://dx.doi.org/10.5281/zenodo.17136454",
+        "http://dx.doi.org/10.5281/zenodo.17136454",
+        "https://zenodo.org/records/17136454",
+        "https://dx.doi.org/10.5281/zenodo.17136453"
+      ],
+      "licenses": [
+        "CC BY"
+      ],
+      "provenance_sources": [
+        "Datacite",
+        "ZENODO"
+      ],
+      "description": null,
+      "authors": [
+        "Dr. Renu Bala"
+      ],
+      "organizations": [],
+      "projects": [],
+      "access_right": "OPEN",
+      "citation_count": 0.0,
+      "evidence": [
+        {
+          "claim_id": "5311d2a92575ff23194e",
+          "record_id": "doi_dedup___::2108ea04f779cca4f802a08edbf520c5",
+          "field": "title",
+          "json_pointer": "/mainTitle",
+          "value": "Artificial Intelligence and the Future of Public Administration: Navigating Ethics, Efficiency, and Democratic Accountability in Algorithmic Governance",
+          "value_sha256": "dc3c0f80cfa9b102a3349b3f23e4c4fc1fd551a5253a3705654f8c9b3af36e7f",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A2108ea04f779cca4f802a08edbf520c5",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "8af86851f733f172179b",
+          "record_id": "doi_dedup___::2108ea04f779cca4f802a08edbf520c5",
+          "field": "product_type",
+          "json_pointer": "/type",
+          "value": "publication",
+          "value_sha256": "1c89e8c8ddd1953ada748582dd97b728a98042a9ce445c4661b22aa203b9e54b",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A2108ea04f779cca4f802a08edbf520c5",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "681b2a658411eb3c9453",
+          "record_id": "doi_dedup___::2108ea04f779cca4f802a08edbf520c5",
+          "field": "publication_date",
+          "json_pointer": "/publicationDate",
+          "value": "2025-09-16",
+          "value_sha256": "4ff4ba1caf12ed4c5d8d2d8e9386d2d369359a8defaea4e9601de5fa5b99af77",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A2108ea04f779cca4f802a08edbf520c5",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "6274286a99682150e026",
+          "record_id": "doi_dedup___::2108ea04f779cca4f802a08edbf520c5",
+          "field": "pid",
+          "json_pointer": "/pids/0",
+          "value": {
+            "scheme": "doi",
+            "value": "10.5281/zenodo.17136454"
+          },
+          "value_sha256": "8f56d36207dc2201104c38bf3bf20131402b4fd35738093b201673314b41df3a",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A2108ea04f779cca4f802a08edbf520c5",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "selected_fields"
+        },
+        {
+          "claim_id": "ffa947f30c0b6e19e617",
+          "record_id": "doi_dedup___::2108ea04f779cca4f802a08edbf520c5",
+          "field": "pid",
+          "json_pointer": "/pids/1",
+          "value": {
+            "scheme": "doi",
+            "value": "10.5281/zenodo.17136453"
+          },
+          "value_sha256": "aa13d8bbe63af9bdebdde4e8e167d838a421551c836cbfba0d32eca3ff9babce",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A2108ea04f779cca4f802a08edbf520c5",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "selected_fields"
+        },
+        {
+          "claim_id": "1ac97fc8327d6383a083",
+          "record_id": "doi_dedup___::2108ea04f779cca4f802a08edbf520c5",
+          "field": "public_url",
+          "json_pointer": "/instances/0/urls/0",
+          "value": "https://dx.doi.org/10.5281/zenodo.17136454",
+          "value_sha256": "c81962fe72e4d64dd8d9c7645eb7d749b6ad2df5f872f9f12204b72c14970541",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A2108ea04f779cca4f802a08edbf520c5",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "fa0851fd9607531009eb",
+          "record_id": "doi_dedup___::2108ea04f779cca4f802a08edbf520c5",
+          "field": "license",
+          "json_pointer": "/instances/0/license",
+          "value": "CC BY",
+          "value_sha256": "fe6f63ffdbda20b467d7b70b133a04a48d597d054854b2c825e07b38da97bb62",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A2108ea04f779cca4f802a08edbf520c5",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "9c57d7d9446c095609b3",
+          "record_id": "doi_dedup___::2108ea04f779cca4f802a08edbf520c5",
+          "field": "provenance_source",
+          "json_pointer": "/instances/0/collectedFrom/value",
+          "value": "Datacite",
+          "value_sha256": "87d10c5da015804479991299e1bfccc3e58fe745838616cfdb208e5af28887e1",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A2108ea04f779cca4f802a08edbf520c5",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "2dd32c1c3b4b6602875e",
+          "record_id": "doi_dedup___::2108ea04f779cca4f802a08edbf520c5",
+          "field": "public_url",
+          "json_pointer": "/instances/1/urls/0",
+          "value": "http://dx.doi.org/10.5281/zenodo.17136454",
+          "value_sha256": "10eff08b52fbc3c6e0d1dcf88e360a35084cd9aad304875fa7875b04f39085af",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A2108ea04f779cca4f802a08edbf520c5",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "c8214db1fe30b0ff312b",
+          "record_id": "doi_dedup___::2108ea04f779cca4f802a08edbf520c5",
+          "field": "public_url",
+          "json_pointer": "/instances/1/urls/1",
+          "value": "https://zenodo.org/records/17136454",
+          "value_sha256": "79739dc89feeb4ed4f8627f759fd13395e224e82c912cd017d28b794b8932840",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A2108ea04f779cca4f802a08edbf520c5",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "e5164f17ceb64d45404b",
+          "record_id": "doi_dedup___::2108ea04f779cca4f802a08edbf520c5",
+          "field": "license",
+          "json_pointer": "/instances/1/license",
+          "value": "CC BY",
+          "value_sha256": "fe6f63ffdbda20b467d7b70b133a04a48d597d054854b2c825e07b38da97bb62",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A2108ea04f779cca4f802a08edbf520c5",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "a0a26e14a648d708b1e2",
+          "record_id": "doi_dedup___::2108ea04f779cca4f802a08edbf520c5",
+          "field": "provenance_source",
+          "json_pointer": "/instances/1/collectedFrom/value",
+          "value": "ZENODO",
+          "value_sha256": "16c0e9bb7877daa27789db8db8bd7257bf5a53a1ce497ab498c74ef9c8fe4e12",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A2108ea04f779cca4f802a08edbf520c5",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "b568e428990555892169",
+          "record_id": "doi_dedup___::2108ea04f779cca4f802a08edbf520c5",
+          "field": "public_url",
+          "json_pointer": "/instances/2/urls/0",
+          "value": "https://dx.doi.org/10.5281/zenodo.17136453",
+          "value_sha256": "5dd0b5b2225792e60b0c3ecb0d159b06c1637781161341d7ebb6bf12a90ba15d",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A2108ea04f779cca4f802a08edbf520c5",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "2945087910d604c76302",
+          "record_id": "doi_dedup___::2108ea04f779cca4f802a08edbf520c5",
+          "field": "license",
+          "json_pointer": "/instances/2/license",
+          "value": "CC BY",
+          "value_sha256": "fe6f63ffdbda20b467d7b70b133a04a48d597d054854b2c825e07b38da97bb62",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A2108ea04f779cca4f802a08edbf520c5",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "29456a37553bb273d287",
+          "record_id": "doi_dedup___::2108ea04f779cca4f802a08edbf520c5",
+          "field": "provenance_source",
+          "json_pointer": "/instances/2/collectedFrom/value",
+          "value": "Datacite",
+          "value_sha256": "87d10c5da015804479991299e1bfccc3e58fe745838616cfdb208e5af28887e1",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A2108ea04f779cca4f802a08edbf520c5",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "7586c59b24035e55638a",
+          "record_id": "doi_dedup___::2108ea04f779cca4f802a08edbf520c5",
+          "field": "provenance_source",
+          "json_pointer": "/collectedFrom/0/value",
+          "value": "Datacite",
+          "value_sha256": "87d10c5da015804479991299e1bfccc3e58fe745838616cfdb208e5af28887e1",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A2108ea04f779cca4f802a08edbf520c5",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "0e8b698983ed85946fd8",
+          "record_id": "doi_dedup___::2108ea04f779cca4f802a08edbf520c5",
+          "field": "provenance_source",
+          "json_pointer": "/collectedFrom/1/value",
+          "value": "ZENODO",
+          "value_sha256": "16c0e9bb7877daa27789db8db8bd7257bf5a53a1ce497ab498c74ef9c8fe4e12",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A2108ea04f779cca4f802a08edbf520c5",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "4c046d9044d85c0820da",
+          "record_id": "doi_dedup___::2108ea04f779cca4f802a08edbf520c5",
+          "field": "author",
+          "json_pointer": "/authors/0/fullName",
+          "value": "Dr. Renu Bala",
+          "value_sha256": "870c20233687913497a12a1b375e3e953993f185f6337d6e8c0c4a8f7cf44991",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A2108ea04f779cca4f802a08edbf520c5",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "41db655f3fac20e26447",
+          "record_id": "doi_dedup___::2108ea04f779cca4f802a08edbf520c5",
+          "field": "access_right",
+          "json_pointer": "/bestAccessRight/label",
+          "value": "OPEN",
+          "value_sha256": "be0a10fd97364a8fcdbc5bee5360b8ef41f3693ffcef3804485a3b96c2b2ab65",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A2108ea04f779cca4f802a08edbf520c5",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "84b1b959ed8aad2c65f2",
+          "record_id": "doi_dedup___::2108ea04f779cca4f802a08edbf520c5",
+          "field": "citation_count",
+          "json_pointer": "/indicators/citationImpact/citationCount",
+          "value": 0.0,
+          "value_sha256": "8aed642bf5118b9d3c859bd4be35ecac75b6e873cce34e7b6f554b06f75550d7",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A2108ea04f779cca4f802a08edbf520c5",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "numeric_cast"
+        }
+      ],
+      "missing_required": [
+        "description"
+      ],
+      "ready_for_follow_up": false,
+      "decision": "rejected",
+      "review_note": "Title is relevant, but the OpenAIRE record has no description, so its content cannot be assessed from the available evidence."
+    },
+    {
+      "record_id": "475c1990cbb2::e9c4cfa6854d6bcc85b1b5b5e0da3e27",
+      "product_type": "dataset",
+      "title": "Public portrait of the uses of AI in the Quebec public administration",
+      "publication_date": "2024-11-08",
+      "pids": [],
+      "public_urls": [
+        "https://open.canada.ca/data/en/dataset/1c9131d2-ab2a-4513-9a46-945b2bc96e1b"
+      ],
+      "licenses": [],
+      "provenance_sources": [
+        "Lunaris"
+      ],
+      "description": "Dans une perspective de transparence et pour assurer la cohérence de l'action gouvernementale en matière d'intelligence artificielle (IA), le ministre de la Cybersécurité et du Numérique a pris, le 28 février 2024, l'arrêté numéro 2024-01 concernant des exigences en matière de ressources informationnelles au regard de l'utilisation de l'intelligence artificielle par les organismes publics. Cette nouvelle obligation a permis au ministère de la Cybersécurité et du Numérique (MCN) de documenter les cas d'utilisations de l'IA dans l'administration publique et d'en établir un portrait. Les informations contenues dans le fichier proviennent donc d'une collecte réalisée auprès des organismes publics. Le portrait présente l'ensemble des initiatives qui sont actuellement en développement ou en production au sein des organismes publics. Toutefois, pour des raisons évidentes de sécurité, les initiatives en lien avec la cybersécurité sont exclues. Pour la même raison, le nom commercial des solutions et des fournisseurs de solutions a été modifié pour un nom générique. Les données contiennent le nom de l'actif informatique, du projet ou de l'initiative en IA, sa catégorie, l'organisme public responsable, le portefeuille ministériel auquel l'organisme est rattaché, les bénéfices associés ainsi que son statut. _Les catégories sont :_ * Aide à la décision, planification et/ou prédiction : Système d'IA utilisé principalement comme outil d'aide à la décision, à la planification ou pour faire des prédictions. * Analyse des comportements/sentiments : Système d'IA utilisé principalement pour faire de l'analyse de comportement ou pour l'analyse de sentiments. * Assistant/agent conversationnel : Système d'IA utilisant la communication en langage naturel et principalement utilisé pour l'assistance à des tâches spécifiques ou pour maintenir une conversation avec un utilisateur. * Automatisation : Système d'IA utilisé principalement pour l'automatisation de tâches et/ou de processus définis et ciblés. * Expérience utilisateur - Personnalisation : Système d'IA utilisé principalement pour l'amélioration de l'expérience utilisateur sur des plateformes ou des sites web (exemple : faciliter les recherches, personnaliser le contenu, etc.). * Formation et apprentissage assisté par l'IA : Système d'IA utilisé principalement dans le cadre de formation et dans l'assistance à l'apprentissage. * Gestion géomatique et géospatiale : Système d'IA utilisé pour la gestion forestière, géologique, cartographique et la géomatique. * Laboratoire et équipement : Initiative ou projet visant la mise en place d'un laboratoire d'expérimentation et/ou l'acquisition d'équipements informatiques dédiés au développement de l'IA . * Système électronique connecté et intelligence ambiante : Système d'IA intégré à des initiatives ou projet visant la mise en œuvre d'un système électronique intelligent, de l'intelligence ambiante ou d'objets connectés. * Traitement d'image : Système d'IA utilisé principalement pour le traitement et l'analyse d'image. _Les statuts sont :_ * Développement de la solution : Ce statut englobe les projets ou initiatives qui sont au stade de développement/acquisition ou en phase de test et validation du cycle de développement d'un système d'IA. * Solution en production : Ce statut englobe les projets ou initiatives qui sont à l'étape de déploiement/intégration ou de maintien et support du cycle de développement d'un système d'IA. * Information indisponible : Ce statut indique que l'information n'a pu être confirmée par l'organisme responsable du projet ou de l'initiative.",
+      "authors": [
+        "Government and Municipalities of Québec | Gouvernement et municipalités du Québec"
+      ],
+      "organizations": [],
+      "projects": [],
+      "access_right": "OPEN",
+      "citation_count": 0.0,
+      "evidence": [
+        {
+          "claim_id": "d1755ca10a8d552464b6",
+          "record_id": "475c1990cbb2::e9c4cfa6854d6bcc85b1b5b5e0da3e27",
+          "field": "title",
+          "json_pointer": "/mainTitle",
+          "value": "Public portrait of the uses of AI in the Quebec public administration",
+          "value_sha256": "bd520e3b2683104e12193a0739694f2551d952382b94d0aa00e705201c968001",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/475c1990cbb2%3A%3Ae9c4cfa6854d6bcc85b1b5b5e0da3e27",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "d8b7cd261fc3f624afe9",
+          "record_id": "475c1990cbb2::e9c4cfa6854d6bcc85b1b5b5e0da3e27",
+          "field": "product_type",
+          "json_pointer": "/type",
+          "value": "dataset",
+          "value_sha256": "e711122088c7d5a3efd85da265136b0964e17ed8b6ae01f7601296dd1b28f99a",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/475c1990cbb2%3A%3Ae9c4cfa6854d6bcc85b1b5b5e0da3e27",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "a05011bc9ae2ff92e135",
+          "record_id": "475c1990cbb2::e9c4cfa6854d6bcc85b1b5b5e0da3e27",
+          "field": "publication_date",
+          "json_pointer": "/publicationDate",
+          "value": "2024-11-08",
+          "value_sha256": "496a30982494fed2c736be1fc79d2862fbf6fda636d9b13bcaa2032748a340aa",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/475c1990cbb2%3A%3Ae9c4cfa6854d6bcc85b1b5b5e0da3e27",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "b24b8a7a009b31007ffe",
+          "record_id": "475c1990cbb2::e9c4cfa6854d6bcc85b1b5b5e0da3e27",
+          "field": "public_url",
+          "json_pointer": "/instances/0/urls/0",
+          "value": "https://open.canada.ca/data/en/dataset/1c9131d2-ab2a-4513-9a46-945b2bc96e1b",
+          "value_sha256": "7e078b04a28718493c74be541ef0eef50c1e12e34d87e210856b40f7d95d20b4",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/475c1990cbb2%3A%3Ae9c4cfa6854d6bcc85b1b5b5e0da3e27",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "42e910e19497a7dc485b",
+          "record_id": "475c1990cbb2::e9c4cfa6854d6bcc85b1b5b5e0da3e27",
+          "field": "provenance_source",
+          "json_pointer": "/instances/0/collectedFrom/value",
+          "value": "Lunaris",
+          "value_sha256": "d1b1e89a91907571770acece3b3d7ce42bd9d9c67505eff98e888a03dd44d75f",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/475c1990cbb2%3A%3Ae9c4cfa6854d6bcc85b1b5b5e0da3e27",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "058670e9a23ab8e4e4b7",
+          "record_id": "475c1990cbb2::e9c4cfa6854d6bcc85b1b5b5e0da3e27",
+          "field": "provenance_source",
+          "json_pointer": "/collectedFrom/0/value",
+          "value": "Lunaris",
+          "value_sha256": "d1b1e89a91907571770acece3b3d7ce42bd9d9c67505eff98e888a03dd44d75f",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/475c1990cbb2%3A%3Ae9c4cfa6854d6bcc85b1b5b5e0da3e27",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "bab9458356dcf2b5b589",
+          "record_id": "475c1990cbb2::e9c4cfa6854d6bcc85b1b5b5e0da3e27",
+          "field": "description",
+          "json_pointer": "/descriptions/0",
+          "value": "Dans une perspective de transparence et pour assurer la cohérence de l'action gouvernementale en matière d'intelligence artificielle (IA), le ministre de la Cybersécurité et du Numérique a pris, le 28 février 2024, l'arrêté numéro 2024-01 concernant des exigences en matière de ressources informationnelles au regard de l'utilisation de l'intelligence artificielle par les organismes publics. Cette nouvelle obligation a permis au ministère de la Cybersécurité et du Numérique (MCN) de documenter les cas d'utilisations de l'IA dans l'administration publique et d'en établir un portrait. Les informations contenues dans le fichier proviennent donc d'une collecte réalisée auprès des organismes publics. Le portrait présente l'ensemble des initiatives qui sont actuellement en développement ou en production au sein des organismes publics. Toutefois, pour des raisons évidentes de sécurité, les initiatives en lien avec la cybersécurité sont exclues. Pour la même raison, le nom commercial des solutions et des fournisseurs de solutions a été modifié pour un nom générique. Les données contiennent le nom de l'actif informatique, du projet ou de l'initiative en IA, sa catégorie, l'organisme public responsable, le portefeuille ministériel auquel l'organisme est rattaché, les bénéfices associés ainsi que son statut. _Les catégories sont :_ * Aide à la décision, planification et/ou prédiction : Système d'IA utilisé principalement comme outil d'aide à la décision, à la planification ou pour faire des prédictions. * Analyse des comportements/sentiments : Système d'IA utilisé principalement pour faire de l'analyse de comportement ou pour l'analyse de sentiments. * Assistant/agent conversationnel : Système d'IA utilisant la communication en langage naturel et principalement utilisé pour l'assistance à des tâches spécifiques ou pour maintenir une conversation avec un utilisateur. * Automatisation : Système d'IA utilisé principalement pour l'automatisation de tâches et/ou de processus définis et ciblés. * Expérience utilisateur - Personnalisation : Système d'IA utilisé principalement pour l'amélioration de l'expérience utilisateur sur des plateformes ou des sites web (exemple : faciliter les recherches, personnaliser le contenu, etc.). * Formation et apprentissage assisté par l'IA : Système d'IA utilisé principalement dans le cadre de formation et dans l'assistance à l'apprentissage. * Gestion géomatique et géospatiale : Système d'IA utilisé pour la gestion forestière, géologique, cartographique et la géomatique. * Laboratoire et équipement : Initiative ou projet visant la mise en place d'un laboratoire d'expérimentation et/ou l'acquisition d'équipements informatiques dédiés au développement de l'IA . * Système électronique connecté et intelligence ambiante : Système d'IA intégré à des initiatives ou projet visant la mise en œuvre d'un système électronique intelligent, de l'intelligence ambiante ou d'objets connectés. * Traitement d'image : Système d'IA utilisé principalement pour le traitement et l'analyse d'image. _Les statuts sont :_ * Développement de la solution : Ce statut englobe les projets ou initiatives qui sont au stade de développement/acquisition ou en phase de test et validation du cycle de développement d'un système d'IA. * Solution en production : Ce statut englobe les projets ou initiatives qui sont à l'étape de déploiement/intégration ou de maintien et support du cycle de développement d'un système d'IA. * Information indisponible : Ce statut indique que l'information n'a pu être confirmée par l'organisme responsable du projet ou de l'initiative.",
+          "value_sha256": "1a66ab426320a903cd587315862da9d9493ff7b3b6dea23245be1f0a59e08b54",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/475c1990cbb2%3A%3Ae9c4cfa6854d6bcc85b1b5b5e0da3e27",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "html_to_text"
+        },
+        {
+          "claim_id": "1cc7494e7fe4c379119e",
+          "record_id": "475c1990cbb2::e9c4cfa6854d6bcc85b1b5b5e0da3e27",
+          "field": "author",
+          "json_pointer": "/authors/0/fullName",
+          "value": "Government and Municipalities of Québec | Gouvernement et municipalités du Québec",
+          "value_sha256": "95ebf6bcc6336d4a0efb0dace1c133db09fb24757a07c09ba7ec40849bde451a",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/475c1990cbb2%3A%3Ae9c4cfa6854d6bcc85b1b5b5e0da3e27",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "50e3c4cfe52b27654170",
+          "record_id": "475c1990cbb2::e9c4cfa6854d6bcc85b1b5b5e0da3e27",
+          "field": "access_right",
+          "json_pointer": "/bestAccessRight/label",
+          "value": "OPEN",
+          "value_sha256": "be0a10fd97364a8fcdbc5bee5360b8ef41f3693ffcef3804485a3b96c2b2ab65",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/475c1990cbb2%3A%3Ae9c4cfa6854d6bcc85b1b5b5e0da3e27",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "5a9217170cab390f5c2d",
+          "record_id": "475c1990cbb2::e9c4cfa6854d6bcc85b1b5b5e0da3e27",
+          "field": "citation_count",
+          "json_pointer": "/indicators/citationImpact/citationCount",
+          "value": 0.0,
+          "value_sha256": "8aed642bf5118b9d3c859bd4be35ecac75b6e873cce34e7b6f554b06f75550d7",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/475c1990cbb2%3A%3Ae9c4cfa6854d6bcc85b1b5b5e0da3e27",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "numeric_cast"
+        }
+      ],
+      "missing_required": [
+        "pid",
+        "license"
+      ],
+      "ready_for_follow_up": false,
+      "decision": "accepted",
+      "review_note": "Official Quebec public-administration AI dataset; accepted for follow-up while the missing PID and licence remain explicit metadata gaps."
+    },
+    {
+      "record_id": "doi_dedup___::8b40365f245ae18f15324887a4fc533a",
+      "product_type": "publication",
+      "title": "AI Readiness Level in Public Administration: Case of the Russian Federation",
+      "publication_date": "2024-03-15",
+      "pids": [
+        {
+          "scheme": "doi",
+          "value": "10.22363/2312-8313-2024-11-1-157-172"
+        }
+      ],
+      "public_urls": [
+        "https://doi.org/10.22363/2312-8313-2024-11-1-157-172",
+        "https://doaj.org/article/f3a3b8ace9a4404e9daf6c877e3095ef"
+      ],
+      "licenses": [
+        "CC BY NC"
+      ],
+      "provenance_sources": [
+        "DOAJ",
+        "Crossref"
+      ],
+      "description": "The study explores approaches to the analysis of measurable indicators of artificial intelligence and its use in the system of sectoral public administration. As a part of the research the author developed the methodological basis for assessing the likelihood of the emergence of artificial intelligence. The research proposed analysis of the external base, technology, statistical reliability, education, labor market, citizens’ perspectives and development of the index of readiness for the emergence of artificial intelligence in sectoral public administration. The author carried out analysis of state functions and tasks for the introduction of artificial intelligence technologies, monitoring of measurable results of the introduction of artificial intelligence, analysis of government programs and cases of digital transformation based on AI technologies. It is shown, that currently, when using artificial intelligence solutions in the public sector, only individual problem blocks are mainly analyzed. The author states that a comprehensive index and a comprehensive risk analysis are not available both in Russia and abroad. The developed approaches to readiness assessment would help to reduce the costs of public administration and the risks of mistakes in the implementation of AI technologies.",
+      "authors": [
+        "Roman S. Stupin"
+      ],
+      "organizations": [
+        {
+          "id": "openorgs____::09b7bad2d223870b39555c88199e9c76",
+          "legal_name": "National Research University Higher School of Economics",
+          "ror": [
+            "https://ror.org/055f7t516"
+          ]
+        },
+        {
+          "id": "openorgs____::d169c7407dd417152596908d48c11460",
+          "legal_name": "Masaryk University",
+          "ror": [
+            "https://ror.org/02j46qs45"
+          ]
+        }
+      ],
+      "projects": [],
+      "access_right": "OPEN",
+      "citation_count": 4.0,
+      "evidence": [
+        {
+          "claim_id": "2012eadf696e355fbcc3",
+          "record_id": "doi_dedup___::8b40365f245ae18f15324887a4fc533a",
+          "field": "title",
+          "json_pointer": "/mainTitle",
+          "value": "AI Readiness Level in Public Administration: Case of the Russian Federation",
+          "value_sha256": "a1fe65ce88f2ba17a2822f797dda7987e4a09664cfa3fad76f501090e4f178fd",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A8b40365f245ae18f15324887a4fc533a",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "3ba6a7029f62e31b0180",
+          "record_id": "doi_dedup___::8b40365f245ae18f15324887a4fc533a",
+          "field": "product_type",
+          "json_pointer": "/type",
+          "value": "publication",
+          "value_sha256": "1c89e8c8ddd1953ada748582dd97b728a98042a9ce445c4661b22aa203b9e54b",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A8b40365f245ae18f15324887a4fc533a",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "8026a6a372b854be5c69",
+          "record_id": "doi_dedup___::8b40365f245ae18f15324887a4fc533a",
+          "field": "publication_date",
+          "json_pointer": "/publicationDate",
+          "value": "2024-03-15",
+          "value_sha256": "914bbf3a80c432cd7aca7dfbbc72cbb7e67a08ed995fc84d0e666045289ec758",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A8b40365f245ae18f15324887a4fc533a",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "2cbc11c9ebcd6f6bdf79",
+          "record_id": "doi_dedup___::8b40365f245ae18f15324887a4fc533a",
+          "field": "pid",
+          "json_pointer": "/pids/0",
+          "value": {
+            "scheme": "doi",
+            "value": "10.22363/2312-8313-2024-11-1-157-172"
+          },
+          "value_sha256": "aaf946a9cf9b37ddf4d06368c54b77decaffe98a000a0316edaa43349ed304c1",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A8b40365f245ae18f15324887a4fc533a",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "selected_fields"
+        },
+        {
+          "claim_id": "daa43f6d2def577b895b",
+          "record_id": "doi_dedup___::8b40365f245ae18f15324887a4fc533a",
+          "field": "public_url",
+          "json_pointer": "/instances/0/urls/0",
+          "value": "https://doi.org/10.22363/2312-8313-2024-11-1-157-172",
+          "value_sha256": "30a82e38758b3cb7ed203bc0bb0341c2ed136aae6823e581f53340bfc84b47ab",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A8b40365f245ae18f15324887a4fc533a",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "116b878d91febbf713d3",
+          "record_id": "doi_dedup___::8b40365f245ae18f15324887a4fc533a",
+          "field": "license",
+          "json_pointer": "/instances/0/license",
+          "value": "CC BY NC",
+          "value_sha256": "a8f6e234567af5ae00968c95b2b372f4d8d4c0db119d7e09d157c934711d676f",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A8b40365f245ae18f15324887a4fc533a",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "71e0044c3a26cd784de8",
+          "record_id": "doi_dedup___::8b40365f245ae18f15324887a4fc533a",
+          "field": "provenance_source",
+          "json_pointer": "/instances/0/collectedFrom/value",
+          "value": "Crossref",
+          "value_sha256": "a7e249258f6a8202d2c3304d3e710e3bc6fe0e3b6c47c1886f3373ef4af08281",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A8b40365f245ae18f15324887a4fc533a",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "4a6e77c7a8ae7f6c0165",
+          "record_id": "doi_dedup___::8b40365f245ae18f15324887a4fc533a",
+          "field": "public_url",
+          "json_pointer": "/instances/1/urls/0",
+          "value": "https://doaj.org/article/f3a3b8ace9a4404e9daf6c877e3095ef",
+          "value_sha256": "1c8ca87e0a1adb9b97c389eae150311b8a587986faac086a8c56d0bde00c4117",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A8b40365f245ae18f15324887a4fc533a",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "d1f59acaaded05ce79d1",
+          "record_id": "doi_dedup___::8b40365f245ae18f15324887a4fc533a",
+          "field": "provenance_source",
+          "json_pointer": "/instances/1/collectedFrom/value",
+          "value": "DOAJ",
+          "value_sha256": "1beedc68c1d590010ea4c9309773710f62357481d81ef2251d640e434b9f92f5",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A8b40365f245ae18f15324887a4fc533a",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "49ec87b2129494ef82de",
+          "record_id": "doi_dedup___::8b40365f245ae18f15324887a4fc533a",
+          "field": "provenance_source",
+          "json_pointer": "/collectedFrom/0/value",
+          "value": "DOAJ",
+          "value_sha256": "1beedc68c1d590010ea4c9309773710f62357481d81ef2251d640e434b9f92f5",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A8b40365f245ae18f15324887a4fc533a",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "52b56f8c74041e0b81fb",
+          "record_id": "doi_dedup___::8b40365f245ae18f15324887a4fc533a",
+          "field": "provenance_source",
+          "json_pointer": "/collectedFrom/1/value",
+          "value": "Crossref",
+          "value_sha256": "a7e249258f6a8202d2c3304d3e710e3bc6fe0e3b6c47c1886f3373ef4af08281",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A8b40365f245ae18f15324887a4fc533a",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "c93221fbac314af0c4ad",
+          "record_id": "doi_dedup___::8b40365f245ae18f15324887a4fc533a",
+          "field": "description",
+          "json_pointer": "/descriptions/0",
+          "value": "The study explores approaches to the analysis of measurable indicators of artificial intelligence and its use in the system of sectoral public administration. As a part of the research the author developed the methodological basis for assessing the likelihood of the emergence of artificial intelligence. The research proposed analysis of the external base, technology, statistical reliability, education, labor market, citizens’ perspectives and development of the index of readiness for the emergence of artificial intelligence in sectoral public administration. The author carried out analysis of state functions and tasks for the introduction of artificial intelligence technologies, monitoring of measurable results of the introduction of artificial intelligence, analysis of government programs and cases of digital transformation based on AI technologies. It is shown, that currently, when using artificial intelligence solutions in the public sector, only individual problem blocks are mainly analyzed. The author states that a comprehensive index and a comprehensive risk analysis are not available both in Russia and abroad. The developed approaches to readiness assessment would help to reduce the costs of public administration and the risks of mistakes in the implementation of AI technologies.",
+          "value_sha256": "89de7647a76c6a66c5fbd823f8c83cf405d6200eb1cbc1b1154b2010bf7342fa",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A8b40365f245ae18f15324887a4fc533a",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "html_to_text"
+        },
+        {
+          "claim_id": "513c59cf948fcea0be1b",
+          "record_id": "doi_dedup___::8b40365f245ae18f15324887a4fc533a",
+          "field": "author",
+          "json_pointer": "/authors/0/fullName",
+          "value": "Roman S. Stupin",
+          "value_sha256": "5266c2d99a658631cb13ba87b007713400a27774b2d0d6e36af7302cae662ad6",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A8b40365f245ae18f15324887a4fc533a",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "a279beb4b8b3b3f37f77",
+          "record_id": "doi_dedup___::8b40365f245ae18f15324887a4fc533a",
+          "field": "organization",
+          "json_pointer": "/organizations/0",
+          "value": {
+            "id": "openorgs____::09b7bad2d223870b39555c88199e9c76",
+            "legal_name": "National Research University Higher School of Economics",
+            "ror": [
+              "https://ror.org/055f7t516"
+            ]
+          },
+          "value_sha256": "5589319fe845869fa58969144b950a4ead28dcef6eb3130067294523a7b03057",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A8b40365f245ae18f15324887a4fc533a",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "selected_fields"
+        },
+        {
+          "claim_id": "8f3a93960604db252c39",
+          "record_id": "doi_dedup___::8b40365f245ae18f15324887a4fc533a",
+          "field": "organization",
+          "json_pointer": "/organizations/1",
+          "value": {
+            "id": "openorgs____::d169c7407dd417152596908d48c11460",
+            "legal_name": "Masaryk University",
+            "ror": [
+              "https://ror.org/02j46qs45"
+            ]
+          },
+          "value_sha256": "c6bf2445eed9d9e7e15a1ba8b95a567761060ee007e847e027d12a087330a10d",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A8b40365f245ae18f15324887a4fc533a",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "selected_fields"
+        },
+        {
+          "claim_id": "6c1c6557afcd7ae7ec28",
+          "record_id": "doi_dedup___::8b40365f245ae18f15324887a4fc533a",
+          "field": "access_right",
+          "json_pointer": "/bestAccessRight/label",
+          "value": "OPEN",
+          "value_sha256": "be0a10fd97364a8fcdbc5bee5360b8ef41f3693ffcef3804485a3b96c2b2ab65",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A8b40365f245ae18f15324887a4fc533a",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "e85e47881934358babe3",
+          "record_id": "doi_dedup___::8b40365f245ae18f15324887a4fc533a",
+          "field": "citation_count",
+          "json_pointer": "/indicators/citationImpact/citationCount",
+          "value": 4.0,
+          "value_sha256": "fbd04e1aae9ce0b11a8946e2c9ac2619f7428a64d32d01eff61d809dcb70ee8e",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A8b40365f245ae18f15324887a4fc533a",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "numeric_cast"
+        }
+      ],
+      "missing_required": [],
+      "ready_for_follow_up": true,
+      "decision": "accepted",
+      "review_note": "Directly relevant case study of AI readiness in Russian public administration with complete configured metadata."
+    },
+    {
+      "record_id": "doi_dedup___::9afdd64526b5c8608642ee1ec705cbe7",
+      "product_type": "publication",
+      "title": "National AI Safety Framework for Bangladesh",
+      "publication_date": "2026-06-24",
+      "pids": [
+        {
+          "scheme": "doi",
+          "value": "10.5281/zenodo.20820947"
+        },
+        {
+          "scheme": "doi",
+          "value": "10.5281/zenodo.20820946"
+        }
+      ],
+      "public_urls": [
+        "https://dx.doi.org/10.5281/zenodo.20820947",
+        "https://zenodo.org/records/20820947",
+        "http://dx.doi.org/10.5281/zenodo.20820947",
+        "https://dx.doi.org/10.5281/zenodo.20820946"
+      ],
+      "licenses": [
+        "CC BY"
+      ],
+      "provenance_sources": [
+        "Datacite",
+        "ZENODO"
+      ],
+      "description": "National AI Safety Framework for Bangladesh (2026–2035) The National AI Safety Framework for Bangladesh is a comprehensive risk-based governance and regulatory framework designed to ensure the safe, ethical, secure, and responsible development, deployment, and use of Artificial Intelligence across Bangladesh. Developed by Atlas AI Institute, the framework establishes national standards for AI safety, transparency, accountability, human rights protection, innovation governance, and risk management. The framework introduces a five-tier AI risk classification model, sector-specific governance requirements, national oversight mechanisms, compliance obligations, and institutional structures to guide AI adoption across healthcare, finance, agriculture, education, public administration, law enforcement, critical infrastructure, and national security sectors. Aligned with international best practices including OECD AI Principles, UNESCO AI Ethics Recommendation, ISO/IEC standards, NIST AI Risk Management Framework, and emerging global AI governance models, the framework aims to position Bangladesh as a responsible leader in AI governance among Global South nations. The framework supports Bangladesh's long-term national development objectives by promoting trustworthy AI innovation, protecting fundamental rights, strengthening public institutions, enhancing economic competitiveness, and ensuring that artificial intelligence contributes to sustainable, inclusive, and equitable national progress through 2035. Author: Nafiul Ahmad RafiInstitution: Atlas AI InstitutePublication Type: Policy Report / National FrameworkYear: 2026",
+      "authors": [
+        "Nafiul Ahmad, Rafi"
+      ],
+      "organizations": [],
+      "projects": [],
+      "access_right": "OPEN",
+      "citation_count": 0.0,
+      "evidence": [
+        {
+          "claim_id": "eb9442aab29676c7a821",
+          "record_id": "doi_dedup___::9afdd64526b5c8608642ee1ec705cbe7",
+          "field": "title",
+          "json_pointer": "/mainTitle",
+          "value": "National AI Safety Framework for Bangladesh",
+          "value_sha256": "0f943f12e99c7417e0eef79a853be98e9cc1cd5d19fa4160ee2d26cb10a6d0d1",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A9afdd64526b5c8608642ee1ec705cbe7",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "91f865ed9715ee2fa011",
+          "record_id": "doi_dedup___::9afdd64526b5c8608642ee1ec705cbe7",
+          "field": "product_type",
+          "json_pointer": "/type",
+          "value": "publication",
+          "value_sha256": "1c89e8c8ddd1953ada748582dd97b728a98042a9ce445c4661b22aa203b9e54b",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A9afdd64526b5c8608642ee1ec705cbe7",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "50ecf14405f94ec72d1a",
+          "record_id": "doi_dedup___::9afdd64526b5c8608642ee1ec705cbe7",
+          "field": "publication_date",
+          "json_pointer": "/publicationDate",
+          "value": "2026-06-24",
+          "value_sha256": "0852fdce4686f7af2021c72348929bc2182155f5d703f434da83bbce94953409",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A9afdd64526b5c8608642ee1ec705cbe7",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "5e20c255c5b494097384",
+          "record_id": "doi_dedup___::9afdd64526b5c8608642ee1ec705cbe7",
+          "field": "pid",
+          "json_pointer": "/pids/0",
+          "value": {
+            "scheme": "doi",
+            "value": "10.5281/zenodo.20820947"
+          },
+          "value_sha256": "5e883bd5838619673e0fe36a191ab997917eb31ad92cf31810b193c31716699c",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A9afdd64526b5c8608642ee1ec705cbe7",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "selected_fields"
+        },
+        {
+          "claim_id": "946a2520cdff7728fea5",
+          "record_id": "doi_dedup___::9afdd64526b5c8608642ee1ec705cbe7",
+          "field": "pid",
+          "json_pointer": "/pids/1",
+          "value": {
+            "scheme": "doi",
+            "value": "10.5281/zenodo.20820946"
+          },
+          "value_sha256": "6c857599e5fc8d2807b5b7db27488e70e1196d298384ad163fe009ec4cb73556",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A9afdd64526b5c8608642ee1ec705cbe7",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "selected_fields"
+        },
+        {
+          "claim_id": "325bc27d588c4b11c387",
+          "record_id": "doi_dedup___::9afdd64526b5c8608642ee1ec705cbe7",
+          "field": "public_url",
+          "json_pointer": "/instances/0/urls/0",
+          "value": "https://dx.doi.org/10.5281/zenodo.20820947",
+          "value_sha256": "1f754fb36d734a3614925ff5593f053d95ad16e2a3af0b0b59bc129b85c8334b",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A9afdd64526b5c8608642ee1ec705cbe7",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "47d3cd27cab57db2a3d9",
+          "record_id": "doi_dedup___::9afdd64526b5c8608642ee1ec705cbe7",
+          "field": "license",
+          "json_pointer": "/instances/0/license",
+          "value": "CC BY",
+          "value_sha256": "fe6f63ffdbda20b467d7b70b133a04a48d597d054854b2c825e07b38da97bb62",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A9afdd64526b5c8608642ee1ec705cbe7",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "6cfb0c5138fa54c7286a",
+          "record_id": "doi_dedup___::9afdd64526b5c8608642ee1ec705cbe7",
+          "field": "provenance_source",
+          "json_pointer": "/instances/0/collectedFrom/value",
+          "value": "Datacite",
+          "value_sha256": "87d10c5da015804479991299e1bfccc3e58fe745838616cfdb208e5af28887e1",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A9afdd64526b5c8608642ee1ec705cbe7",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "2c92ba320ff71d6c2ccd",
+          "record_id": "doi_dedup___::9afdd64526b5c8608642ee1ec705cbe7",
+          "field": "public_url",
+          "json_pointer": "/instances/1/urls/0",
+          "value": "https://zenodo.org/records/20820947",
+          "value_sha256": "b7f689fd25398f8ec3fc60eded68b92668325b5a3d4e17d8e76a3fcfc3033fc6",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A9afdd64526b5c8608642ee1ec705cbe7",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "500f1c85e7d178339280",
+          "record_id": "doi_dedup___::9afdd64526b5c8608642ee1ec705cbe7",
+          "field": "public_url",
+          "json_pointer": "/instances/1/urls/1",
+          "value": "http://dx.doi.org/10.5281/zenodo.20820947",
+          "value_sha256": "2e3ecfefa7ef7b67b3ca74ba9ad035f9ca48c2fcb524723ea350d6c9b3ec0981",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A9afdd64526b5c8608642ee1ec705cbe7",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "90a343663edac818cef6",
+          "record_id": "doi_dedup___::9afdd64526b5c8608642ee1ec705cbe7",
+          "field": "license",
+          "json_pointer": "/instances/1/license",
+          "value": "CC BY",
+          "value_sha256": "fe6f63ffdbda20b467d7b70b133a04a48d597d054854b2c825e07b38da97bb62",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A9afdd64526b5c8608642ee1ec705cbe7",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "1669df6ad1ec210118b9",
+          "record_id": "doi_dedup___::9afdd64526b5c8608642ee1ec705cbe7",
+          "field": "provenance_source",
+          "json_pointer": "/instances/1/collectedFrom/value",
+          "value": "ZENODO",
+          "value_sha256": "16c0e9bb7877daa27789db8db8bd7257bf5a53a1ce497ab498c74ef9c8fe4e12",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A9afdd64526b5c8608642ee1ec705cbe7",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "fb672b3eb28514d571e3",
+          "record_id": "doi_dedup___::9afdd64526b5c8608642ee1ec705cbe7",
+          "field": "public_url",
+          "json_pointer": "/instances/2/urls/0",
+          "value": "https://dx.doi.org/10.5281/zenodo.20820946",
+          "value_sha256": "c2227c824b39d87442dd9acdc6e565bcb132f729074e10540993763f6889916d",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A9afdd64526b5c8608642ee1ec705cbe7",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "2117d07acbf48228c85c",
+          "record_id": "doi_dedup___::9afdd64526b5c8608642ee1ec705cbe7",
+          "field": "license",
+          "json_pointer": "/instances/2/license",
+          "value": "CC BY",
+          "value_sha256": "fe6f63ffdbda20b467d7b70b133a04a48d597d054854b2c825e07b38da97bb62",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A9afdd64526b5c8608642ee1ec705cbe7",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "587202e4b75160c57600",
+          "record_id": "doi_dedup___::9afdd64526b5c8608642ee1ec705cbe7",
+          "field": "provenance_source",
+          "json_pointer": "/instances/2/collectedFrom/value",
+          "value": "Datacite",
+          "value_sha256": "87d10c5da015804479991299e1bfccc3e58fe745838616cfdb208e5af28887e1",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A9afdd64526b5c8608642ee1ec705cbe7",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "c4359c2431534e06c41b",
+          "record_id": "doi_dedup___::9afdd64526b5c8608642ee1ec705cbe7",
+          "field": "provenance_source",
+          "json_pointer": "/collectedFrom/0/value",
+          "value": "Datacite",
+          "value_sha256": "87d10c5da015804479991299e1bfccc3e58fe745838616cfdb208e5af28887e1",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A9afdd64526b5c8608642ee1ec705cbe7",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "ccfebad8606daab13e1f",
+          "record_id": "doi_dedup___::9afdd64526b5c8608642ee1ec705cbe7",
+          "field": "provenance_source",
+          "json_pointer": "/collectedFrom/1/value",
+          "value": "ZENODO",
+          "value_sha256": "16c0e9bb7877daa27789db8db8bd7257bf5a53a1ce497ab498c74ef9c8fe4e12",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A9afdd64526b5c8608642ee1ec705cbe7",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "55a39c480fe029ddc0fd",
+          "record_id": "doi_dedup___::9afdd64526b5c8608642ee1ec705cbe7",
+          "field": "description",
+          "json_pointer": "/descriptions/0",
+          "value": "National AI Safety Framework for Bangladesh (2026–2035) The National AI Safety Framework for Bangladesh is a comprehensive risk-based governance and regulatory framework designed to ensure the safe, ethical, secure, and responsible development, deployment, and use of Artificial Intelligence across Bangladesh. Developed by Atlas AI Institute, the framework establishes national standards for AI safety, transparency, accountability, human rights protection, innovation governance, and risk management. The framework introduces a five-tier AI risk classification model, sector-specific governance requirements, national oversight mechanisms, compliance obligations, and institutional structures to guide AI adoption across healthcare, finance, agriculture, education, public administration, law enforcement, critical infrastructure, and national security sectors. Aligned with international best practices including OECD AI Principles, UNESCO AI Ethics Recommendation, ISO/IEC standards, NIST AI Risk Management Framework, and emerging global AI governance models, the framework aims to position Bangladesh as a responsible leader in AI governance among Global South nations. The framework supports Bangladesh's long-term national development objectives by promoting trustworthy AI innovation, protecting fundamental rights, strengthening public institutions, enhancing economic competitiveness, and ensuring that artificial intelligence contributes to sustainable, inclusive, and equitable national progress through 2035. Author: Nafiul Ahmad RafiInstitution: Atlas AI InstitutePublication Type: Policy Report / National FrameworkYear: 2026",
+          "value_sha256": "a8488138e459a3ae6d408b7161578db828170eda475bd962f50bb5bfc9a45af7",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A9afdd64526b5c8608642ee1ec705cbe7",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "html_to_text"
+        },
+        {
+          "claim_id": "ae21cd4bdf5f831e3c46",
+          "record_id": "doi_dedup___::9afdd64526b5c8608642ee1ec705cbe7",
+          "field": "author",
+          "json_pointer": "/authors/0/fullName",
+          "value": "Nafiul Ahmad, Rafi",
+          "value_sha256": "679ed2fbc574cc87176978b4d2e43c272723434ca70cae5edc117ff2f018337f",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A9afdd64526b5c8608642ee1ec705cbe7",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "3531d5f080e69820cbd7",
+          "record_id": "doi_dedup___::9afdd64526b5c8608642ee1ec705cbe7",
+          "field": "access_right",
+          "json_pointer": "/bestAccessRight/label",
+          "value": "OPEN",
+          "value_sha256": "be0a10fd97364a8fcdbc5bee5360b8ef41f3693ffcef3804485a3b96c2b2ab65",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A9afdd64526b5c8608642ee1ec705cbe7",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "126278ec5b18a90f8d2b",
+          "record_id": "doi_dedup___::9afdd64526b5c8608642ee1ec705cbe7",
+          "field": "citation_count",
+          "json_pointer": "/indicators/citationImpact/citationCount",
+          "value": 0.0,
+          "value_sha256": "8aed642bf5118b9d3c859bd4be35ecac75b6e873cce34e7b6f554b06f75550d7",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A9afdd64526b5c8608642ee1ec705cbe7",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "numeric_cast"
+        }
+      ],
+      "missing_required": [],
+      "ready_for_follow_up": true,
+      "decision": "rejected",
+      "review_note": "This self-published framework is not clearly an official Government of Bangladesh source; exclude it to avoid implying official status."
+    },
+    {
+      "record_id": "doi_dedup___::f1d8f222f0695870529a4ce2b8d6eef2",
+      "product_type": "publication",
+      "title": "Artificial Intelligence in Public Administration: A Bibliometric Analysis from 2015-2026 Based on Scopus Data",
+      "publication_date": "2026-06-05",
+      "pids": [
+        {
+          "scheme": "doi",
+          "value": "10.47191/ijmra/v9-i6-01"
+        },
+        {
+          "scheme": "doi",
+          "value": "10.5281/zenodo.20506555"
+        },
+        {
+          "scheme": "doi",
+          "value": "10.5281/zenodo.20506554"
+        }
+      ],
+      "public_urls": [
+        "https://doi.org/10.47191/ijmra/v9-i6-01",
+        "https://dx.doi.org/10.5281/zenodo.20506555",
+        "https://zenodo.org/records/20506555",
+        "http://dx.doi.org/10.5281/zenodo.20506555",
+        "https://dx.doi.org/10.5281/zenodo.20506554"
+      ],
+      "licenses": [
+        "CC BY"
+      ],
+      "provenance_sources": [
+        "Datacite",
+        "ZENODO",
+        "Crossref"
+      ],
+      "description": "Background: The rapid advancement of artificial intelligence (AI) has driven a significant transformation in modern public administration practices; however, comprehensive bibliometric mapping focused on the explosive period of the last decade remains highly limited. Objectives: This study aims to analyze the developmental landscape of scientific literature on AI in public administration during the 2015-2025 period, encompassing annual publication trends, geographical and institutional distributions, international collaboration networks, as well as the thematic and conceptual structures dominating academic discourse in this field. Methods: This study employs a quantitative bibliometric approach combined with a systematic literature review based on the PRISMA framework. Data were retrieved from the Scopus database using advanced search queries with the keywords \"artificial intelligence\" AND \"public administration,\" covering publications from 2015 to 2025. Following a rigorous selection process based on inclusion and exclusion criteria, 729 English language journal articles were analyzed using VOSviewer software to generate visualizations of keyword co-occurrence networks, international collaborations, and thematic cluster mapping. Results: The findings indicate significant growth in publications post 2020, with the United States emerging as the dominant contributor. Co-occurrence analysis identified three primary thematic clusters: digital transformation and governance, data-driven approaches for decision-making, and the application of AI in public health, while issues regarding algorithmic ethics and public trust remain underrepresented. Conclusion: AI in public administration is a rapidly evolving field of study that requires a more inclusive, contextual, and research-oriented agenda focused on democratic values and responsible governance.",
+      "authors": [
+        "Rahmat Nurjaman",
+        "Latif karim",
+        "Marini"
+      ],
+      "organizations": [
+        {
+          "id": "openorgs____::417dccaa6bb8c09c0bf98c687bf32796",
+          "legal_name": "Cenderawasih University",
+          "ror": [
+            "https://ror.org/031bayg24"
+          ]
+        }
+      ],
+      "projects": [],
+      "access_right": "OPEN",
+      "citation_count": 0.0,
+      "evidence": [
+        {
+          "claim_id": "63f7772ce5a57c6eaf02",
+          "record_id": "doi_dedup___::f1d8f222f0695870529a4ce2b8d6eef2",
+          "field": "title",
+          "json_pointer": "/mainTitle",
+          "value": "Artificial Intelligence in Public Administration: A Bibliometric Analysis from 2015-2026 Based on Scopus Data",
+          "value_sha256": "b78344c9602b9cca977cd6ceb23185c7bcf3e34f58231801aa074b64a2474d03",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3Af1d8f222f0695870529a4ce2b8d6eef2",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "674734174ef01adff1d5",
+          "record_id": "doi_dedup___::f1d8f222f0695870529a4ce2b8d6eef2",
+          "field": "product_type",
+          "json_pointer": "/type",
+          "value": "publication",
+          "value_sha256": "1c89e8c8ddd1953ada748582dd97b728a98042a9ce445c4661b22aa203b9e54b",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3Af1d8f222f0695870529a4ce2b8d6eef2",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "c00ad56cdce809cfc339",
+          "record_id": "doi_dedup___::f1d8f222f0695870529a4ce2b8d6eef2",
+          "field": "publication_date",
+          "json_pointer": "/publicationDate",
+          "value": "2026-06-05",
+          "value_sha256": "5e63f8b5bd5f34997577dae5e441738aae39ce9e88e1786f61f925d569863e48",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3Af1d8f222f0695870529a4ce2b8d6eef2",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "75e82c8e3c1275ea13ce",
+          "record_id": "doi_dedup___::f1d8f222f0695870529a4ce2b8d6eef2",
+          "field": "pid",
+          "json_pointer": "/pids/0",
+          "value": {
+            "scheme": "doi",
+            "value": "10.47191/ijmra/v9-i6-01"
+          },
+          "value_sha256": "6b4e8ceaa1014a691df3ca85074e47e2410aa117dd11f0d774c45a42358b73de",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3Af1d8f222f0695870529a4ce2b8d6eef2",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "selected_fields"
+        },
+        {
+          "claim_id": "7fb85762c88bb3b90432",
+          "record_id": "doi_dedup___::f1d8f222f0695870529a4ce2b8d6eef2",
+          "field": "pid",
+          "json_pointer": "/pids/1",
+          "value": {
+            "scheme": "doi",
+            "value": "10.5281/zenodo.20506555"
+          },
+          "value_sha256": "c4b78ec13c2d2040126745e71087a9c10cb3306b33f8543b327b813a5d093d5d",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3Af1d8f222f0695870529a4ce2b8d6eef2",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "selected_fields"
+        },
+        {
+          "claim_id": "ea8ff32db1ddeb99934d",
+          "record_id": "doi_dedup___::f1d8f222f0695870529a4ce2b8d6eef2",
+          "field": "pid",
+          "json_pointer": "/pids/2",
+          "value": {
+            "scheme": "doi",
+            "value": "10.5281/zenodo.20506554"
+          },
+          "value_sha256": "a64366aacab312720a48354d6945a693c418986c9204a889fc0da51d056e8ab1",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3Af1d8f222f0695870529a4ce2b8d6eef2",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "selected_fields"
+        },
+        {
+          "claim_id": "a4cf0f19b0acf5330f35",
+          "record_id": "doi_dedup___::f1d8f222f0695870529a4ce2b8d6eef2",
+          "field": "public_url",
+          "json_pointer": "/instances/0/urls/0",
+          "value": "https://doi.org/10.47191/ijmra/v9-i6-01",
+          "value_sha256": "4768554728f1010123d6f5c68b18533cf556b1c2def4b0c8b97c582336b5ff36",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3Af1d8f222f0695870529a4ce2b8d6eef2",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "15fde1ca248dc04d1ab5",
+          "record_id": "doi_dedup___::f1d8f222f0695870529a4ce2b8d6eef2",
+          "field": "provenance_source",
+          "json_pointer": "/instances/0/collectedFrom/value",
+          "value": "Crossref",
+          "value_sha256": "a7e249258f6a8202d2c3304d3e710e3bc6fe0e3b6c47c1886f3373ef4af08281",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3Af1d8f222f0695870529a4ce2b8d6eef2",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "2f2d52b2ee48e19a9489",
+          "record_id": "doi_dedup___::f1d8f222f0695870529a4ce2b8d6eef2",
+          "field": "public_url",
+          "json_pointer": "/instances/1/urls/0",
+          "value": "https://dx.doi.org/10.5281/zenodo.20506555",
+          "value_sha256": "a01e8876eb5628e168eb0dfa58a609a4d91336fd811b1e8f9aa813b258e7cb60",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3Af1d8f222f0695870529a4ce2b8d6eef2",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "df404b30b51ed3153a8b",
+          "record_id": "doi_dedup___::f1d8f222f0695870529a4ce2b8d6eef2",
+          "field": "license",
+          "json_pointer": "/instances/1/license",
+          "value": "CC BY",
+          "value_sha256": "fe6f63ffdbda20b467d7b70b133a04a48d597d054854b2c825e07b38da97bb62",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3Af1d8f222f0695870529a4ce2b8d6eef2",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "a8ba061223d996d62b45",
+          "record_id": "doi_dedup___::f1d8f222f0695870529a4ce2b8d6eef2",
+          "field": "provenance_source",
+          "json_pointer": "/instances/1/collectedFrom/value",
+          "value": "Datacite",
+          "value_sha256": "87d10c5da015804479991299e1bfccc3e58fe745838616cfdb208e5af28887e1",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3Af1d8f222f0695870529a4ce2b8d6eef2",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "b6fb61c25f614bb6adbd",
+          "record_id": "doi_dedup___::f1d8f222f0695870529a4ce2b8d6eef2",
+          "field": "public_url",
+          "json_pointer": "/instances/2/urls/0",
+          "value": "https://zenodo.org/records/20506555",
+          "value_sha256": "cee15b374073d056acb698436d96bc3de1b6849ef5bd9e3f385767ce6ea2f0e6",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3Af1d8f222f0695870529a4ce2b8d6eef2",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "9e6a0259c0768eda417b",
+          "record_id": "doi_dedup___::f1d8f222f0695870529a4ce2b8d6eef2",
+          "field": "public_url",
+          "json_pointer": "/instances/2/urls/1",
+          "value": "http://dx.doi.org/10.5281/zenodo.20506555",
+          "value_sha256": "e04fb5e54942cbe0e34b8273eef6aa368292b971d50dfa86e4574e0e0c31ad78",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3Af1d8f222f0695870529a4ce2b8d6eef2",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "e87e459b9fea1ae3ccc3",
+          "record_id": "doi_dedup___::f1d8f222f0695870529a4ce2b8d6eef2",
+          "field": "license",
+          "json_pointer": "/instances/2/license",
+          "value": "CC BY",
+          "value_sha256": "fe6f63ffdbda20b467d7b70b133a04a48d597d054854b2c825e07b38da97bb62",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3Af1d8f222f0695870529a4ce2b8d6eef2",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "c8d1d1db1f3ede506a37",
+          "record_id": "doi_dedup___::f1d8f222f0695870529a4ce2b8d6eef2",
+          "field": "provenance_source",
+          "json_pointer": "/instances/2/collectedFrom/value",
+          "value": "ZENODO",
+          "value_sha256": "16c0e9bb7877daa27789db8db8bd7257bf5a53a1ce497ab498c74ef9c8fe4e12",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3Af1d8f222f0695870529a4ce2b8d6eef2",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "01d7c5ecae1e25fa1086",
+          "record_id": "doi_dedup___::f1d8f222f0695870529a4ce2b8d6eef2",
+          "field": "public_url",
+          "json_pointer": "/instances/3/urls/0",
+          "value": "https://dx.doi.org/10.5281/zenodo.20506554",
+          "value_sha256": "10da32cd2ac972b8712bf3b19e3cc382b74c186c8a8842bcac4b9c83b0e4b6bc",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3Af1d8f222f0695870529a4ce2b8d6eef2",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "fc995a0c54be9df821e5",
+          "record_id": "doi_dedup___::f1d8f222f0695870529a4ce2b8d6eef2",
+          "field": "license",
+          "json_pointer": "/instances/3/license",
+          "value": "CC BY",
+          "value_sha256": "fe6f63ffdbda20b467d7b70b133a04a48d597d054854b2c825e07b38da97bb62",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3Af1d8f222f0695870529a4ce2b8d6eef2",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "f00293169924a82a6ff8",
+          "record_id": "doi_dedup___::f1d8f222f0695870529a4ce2b8d6eef2",
+          "field": "provenance_source",
+          "json_pointer": "/instances/3/collectedFrom/value",
+          "value": "Datacite",
+          "value_sha256": "87d10c5da015804479991299e1bfccc3e58fe745838616cfdb208e5af28887e1",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3Af1d8f222f0695870529a4ce2b8d6eef2",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "b852096f63a43621601d",
+          "record_id": "doi_dedup___::f1d8f222f0695870529a4ce2b8d6eef2",
+          "field": "provenance_source",
+          "json_pointer": "/collectedFrom/0/value",
+          "value": "Datacite",
+          "value_sha256": "87d10c5da015804479991299e1bfccc3e58fe745838616cfdb208e5af28887e1",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3Af1d8f222f0695870529a4ce2b8d6eef2",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "d67da712e61b1e7b30c0",
+          "record_id": "doi_dedup___::f1d8f222f0695870529a4ce2b8d6eef2",
+          "field": "provenance_source",
+          "json_pointer": "/collectedFrom/1/value",
+          "value": "ZENODO",
+          "value_sha256": "16c0e9bb7877daa27789db8db8bd7257bf5a53a1ce497ab498c74ef9c8fe4e12",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3Af1d8f222f0695870529a4ce2b8d6eef2",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "dcfb03a7201cb3862dce",
+          "record_id": "doi_dedup___::f1d8f222f0695870529a4ce2b8d6eef2",
+          "field": "provenance_source",
+          "json_pointer": "/collectedFrom/2/value",
+          "value": "Crossref",
+          "value_sha256": "a7e249258f6a8202d2c3304d3e710e3bc6fe0e3b6c47c1886f3373ef4af08281",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3Af1d8f222f0695870529a4ce2b8d6eef2",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "73027820241f9a0b23fc",
+          "record_id": "doi_dedup___::f1d8f222f0695870529a4ce2b8d6eef2",
+          "field": "description",
+          "json_pointer": "/descriptions/0",
+          "value": "Background: The rapid advancement of artificial intelligence (AI) has driven a significant transformation in modern public administration practices; however, comprehensive bibliometric mapping focused on the explosive period of the last decade remains highly limited. Objectives: This study aims to analyze the developmental landscape of scientific literature on AI in public administration during the 2015-2025 period, encompassing annual publication trends, geographical and institutional distributions, international collaboration networks, as well as the thematic and conceptual structures dominating academic discourse in this field. Methods: This study employs a quantitative bibliometric approach combined with a systematic literature review based on the PRISMA framework. Data were retrieved from the Scopus database using advanced search queries with the keywords \"artificial intelligence\" AND \"public administration,\" covering publications from 2015 to 2025. Following a rigorous selection process based on inclusion and exclusion criteria, 729 English language journal articles were analyzed using VOSviewer software to generate visualizations of keyword co-occurrence networks, international collaborations, and thematic cluster mapping. Results: The findings indicate significant growth in publications post 2020, with the United States emerging as the dominant contributor. Co-occurrence analysis identified three primary thematic clusters: digital transformation and governance, data-driven approaches for decision-making, and the application of AI in public health, while issues regarding algorithmic ethics and public trust remain underrepresented. Conclusion: AI in public administration is a rapidly evolving field of study that requires a more inclusive, contextual, and research-oriented agenda focused on democratic values and responsible governance.",
+          "value_sha256": "0bdf010fa64c4b3657db5d6d873d6f8d0d432b0b220622d440063fcec9ad5c2c",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3Af1d8f222f0695870529a4ce2b8d6eef2",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "html_to_text"
+        },
+        {
+          "claim_id": "9784033e61064418f5d8",
+          "record_id": "doi_dedup___::f1d8f222f0695870529a4ce2b8d6eef2",
+          "field": "author",
+          "json_pointer": "/authors/0/fullName",
+          "value": "Rahmat Nurjaman",
+          "value_sha256": "5e01df507a18c82a615e4cad9d74b57c414aabe7a92f5e4a58da391e1ce74750",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3Af1d8f222f0695870529a4ce2b8d6eef2",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "ffa7db1bd24f6d1e79dd",
+          "record_id": "doi_dedup___::f1d8f222f0695870529a4ce2b8d6eef2",
+          "field": "author",
+          "json_pointer": "/authors/1/fullName",
+          "value": "Latif karim",
+          "value_sha256": "8786975f2c90427c2d6d5a151d9fbb4a22be05fce3284639be2381f34cd41301",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3Af1d8f222f0695870529a4ce2b8d6eef2",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "dcd9ce000d376cc3092c",
+          "record_id": "doi_dedup___::f1d8f222f0695870529a4ce2b8d6eef2",
+          "field": "author",
+          "json_pointer": "/authors/2/fullName",
+          "value": "Marini",
+          "value_sha256": "a8ed410d7465d21f3934ef6fe2772c77c0468b9f98e99cc243d75d5644cef363",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3Af1d8f222f0695870529a4ce2b8d6eef2",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "b817ebeabdd87ed60327",
+          "record_id": "doi_dedup___::f1d8f222f0695870529a4ce2b8d6eef2",
+          "field": "organization",
+          "json_pointer": "/organizations/0",
+          "value": {
+            "id": "openorgs____::417dccaa6bb8c09c0bf98c687bf32796",
+            "legal_name": "Cenderawasih University",
+            "ror": [
+              "https://ror.org/031bayg24"
+            ]
+          },
+          "value_sha256": "3d99808457160cafed45ba6bb5f2b5259d6960505a41049526b2b4adb49c5153",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3Af1d8f222f0695870529a4ce2b8d6eef2",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "selected_fields"
+        },
+        {
+          "claim_id": "c3e31a925a3e99b01ee4",
+          "record_id": "doi_dedup___::f1d8f222f0695870529a4ce2b8d6eef2",
+          "field": "access_right",
+          "json_pointer": "/bestAccessRight/label",
+          "value": "OPEN",
+          "value_sha256": "be0a10fd97364a8fcdbc5bee5360b8ef41f3693ffcef3804485a3b96c2b2ab65",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3Af1d8f222f0695870529a4ce2b8d6eef2",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "9b757e30564409c8a9e1",
+          "record_id": "doi_dedup___::f1d8f222f0695870529a4ce2b8d6eef2",
+          "field": "citation_count",
+          "json_pointer": "/indicators/citationImpact/citationCount",
+          "value": 0.0,
+          "value_sha256": "8aed642bf5118b9d3c859bd4be35ecac75b6e873cce34e7b6f554b06f75550d7",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3Af1d8f222f0695870529a4ce2b8d6eef2",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "numeric_cast"
+        }
+      ],
+      "missing_required": [],
+      "ready_for_follow_up": true,
+      "decision": "accepted",
+      "review_note": "Relevant bibliometric mapping; retain with caution because the title says 2015-2026 while the description states 2015-2025."
+    },
+    {
+      "record_id": "doi_dedup___::89d55ce4fb37a378debf82718528c8a8",
+      "product_type": "publication",
+      "title": "Artificial intelligence implementation strategies in public administration: best practices and challenges",
+      "publication_date": "2024-06-21",
+      "pids": [
+        {
+          "scheme": "doi",
+          "value": "10.5281/zenodo.12208290"
+        },
+        {
+          "scheme": "doi",
+          "value": "10.5281/zenodo.12208291"
+        }
+      ],
+      "public_urls": [
+        "https://dx.doi.org/10.5281/zenodo.12208290",
+        "https://dx.doi.org/10.5281/zenodo.12208291",
+        "http://dx.doi.org/10.5281/zenodo.12208291",
+        "https://zenodo.org/records/12208291"
+      ],
+      "licenses": [
+        "CC BY"
+      ],
+      "provenance_sources": [
+        "Datacite",
+        "ZENODO"
+      ],
+      "description": "This article explores the implementation of artificial intelligence in public administration through thelens of strategy, ethics, and public engagement. It reveals how innovations in the field of AI can transformmanagement processes, improving the level of services and simplifying the solution of complex tasks.Prospective directions and potential risks are discussed, with special emphasis on the importance ofan ethical approach and active involvement of citizens in decision–making processes. A critical analysisof current publications is provided, emphasizing the need for a deeper understanding of this dynamicfield. Also, this article examines the international experience of using artificial intelligence in publicadministration, provides examples of such use and a brief analysis. In conclusion, recommendationsare formulated for the development of more effective strategies for the use of AI that can be adaptedat the local and international levels.",
+      "authors": [
+        "Buleiko, Valentyn"
+      ],
+      "organizations": [],
+      "projects": [],
+      "access_right": "OPEN",
+      "citation_count": 0.0,
+      "evidence": [
+        {
+          "claim_id": "bb0f51f1ac3315d7a114",
+          "record_id": "doi_dedup___::89d55ce4fb37a378debf82718528c8a8",
+          "field": "title",
+          "json_pointer": "/mainTitle",
+          "value": "Artificial intelligence implementation strategies in public administration: best practices and challenges",
+          "value_sha256": "1f9e3d6a4f5d619e657a2c14459f3ec3ef0035a5e9ff301edcf0c3f22f211e9a",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A89d55ce4fb37a378debf82718528c8a8",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "184b6993e950254700ac",
+          "record_id": "doi_dedup___::89d55ce4fb37a378debf82718528c8a8",
+          "field": "product_type",
+          "json_pointer": "/type",
+          "value": "publication",
+          "value_sha256": "1c89e8c8ddd1953ada748582dd97b728a98042a9ce445c4661b22aa203b9e54b",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A89d55ce4fb37a378debf82718528c8a8",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "768ae5f0592af670ec52",
+          "record_id": "doi_dedup___::89d55ce4fb37a378debf82718528c8a8",
+          "field": "publication_date",
+          "json_pointer": "/publicationDate",
+          "value": "2024-06-21",
+          "value_sha256": "5b29ec09777c44919d0517c338800d0177a6466ccd4176b9c22485805cd6439d",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A89d55ce4fb37a378debf82718528c8a8",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "ae5a8eb1e800a042d48f",
+          "record_id": "doi_dedup___::89d55ce4fb37a378debf82718528c8a8",
+          "field": "pid",
+          "json_pointer": "/pids/0",
+          "value": {
+            "scheme": "doi",
+            "value": "10.5281/zenodo.12208290"
+          },
+          "value_sha256": "263846fd41fd48061af60217046a48e552dbaec9d0cf700ca48a54013f4380f1",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A89d55ce4fb37a378debf82718528c8a8",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "selected_fields"
+        },
+        {
+          "claim_id": "c2853d11bbb8b74e506a",
+          "record_id": "doi_dedup___::89d55ce4fb37a378debf82718528c8a8",
+          "field": "pid",
+          "json_pointer": "/pids/1",
+          "value": {
+            "scheme": "doi",
+            "value": "10.5281/zenodo.12208291"
+          },
+          "value_sha256": "c1e96c8f28e53a88010691cbc0c287e66a6449d5df4ddd89b00e2ffb952c83ea",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A89d55ce4fb37a378debf82718528c8a8",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "selected_fields"
+        },
+        {
+          "claim_id": "d630b6ae998f5f2de3fb",
+          "record_id": "doi_dedup___::89d55ce4fb37a378debf82718528c8a8",
+          "field": "public_url",
+          "json_pointer": "/instances/0/urls/0",
+          "value": "https://dx.doi.org/10.5281/zenodo.12208290",
+          "value_sha256": "dd2154ae45e2001e4518322053cdb44e34355b7fa9f4dce828ec2fdf8f944c57",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A89d55ce4fb37a378debf82718528c8a8",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "94ea70940794bd6d1522",
+          "record_id": "doi_dedup___::89d55ce4fb37a378debf82718528c8a8",
+          "field": "license",
+          "json_pointer": "/instances/0/license",
+          "value": "CC BY",
+          "value_sha256": "fe6f63ffdbda20b467d7b70b133a04a48d597d054854b2c825e07b38da97bb62",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A89d55ce4fb37a378debf82718528c8a8",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "b94a5a6e0971dc378c29",
+          "record_id": "doi_dedup___::89d55ce4fb37a378debf82718528c8a8",
+          "field": "provenance_source",
+          "json_pointer": "/instances/0/collectedFrom/value",
+          "value": "Datacite",
+          "value_sha256": "87d10c5da015804479991299e1bfccc3e58fe745838616cfdb208e5af28887e1",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A89d55ce4fb37a378debf82718528c8a8",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "4b98013c0485095a02c8",
+          "record_id": "doi_dedup___::89d55ce4fb37a378debf82718528c8a8",
+          "field": "public_url",
+          "json_pointer": "/instances/1/urls/0",
+          "value": "https://dx.doi.org/10.5281/zenodo.12208291",
+          "value_sha256": "39ba916094851ae69450172be4a793383547bb27245f0c917fb133267675d240",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A89d55ce4fb37a378debf82718528c8a8",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "d8a2eaa15aebaed5acb1",
+          "record_id": "doi_dedup___::89d55ce4fb37a378debf82718528c8a8",
+          "field": "license",
+          "json_pointer": "/instances/1/license",
+          "value": "CC BY",
+          "value_sha256": "fe6f63ffdbda20b467d7b70b133a04a48d597d054854b2c825e07b38da97bb62",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A89d55ce4fb37a378debf82718528c8a8",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "d4a143a3feaf332cafec",
+          "record_id": "doi_dedup___::89d55ce4fb37a378debf82718528c8a8",
+          "field": "provenance_source",
+          "json_pointer": "/instances/1/collectedFrom/value",
+          "value": "Datacite",
+          "value_sha256": "87d10c5da015804479991299e1bfccc3e58fe745838616cfdb208e5af28887e1",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A89d55ce4fb37a378debf82718528c8a8",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "2b297b89b5556d98e858",
+          "record_id": "doi_dedup___::89d55ce4fb37a378debf82718528c8a8",
+          "field": "public_url",
+          "json_pointer": "/instances/2/urls/0",
+          "value": "http://dx.doi.org/10.5281/zenodo.12208291",
+          "value_sha256": "7b18220dc865b583bf61e4a85aafdce09ec2c272ab497d47299ccf1d814bcd8a",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A89d55ce4fb37a378debf82718528c8a8",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "d830b50d6f56c52a2f7d",
+          "record_id": "doi_dedup___::89d55ce4fb37a378debf82718528c8a8",
+          "field": "public_url",
+          "json_pointer": "/instances/2/urls/1",
+          "value": "https://zenodo.org/records/12208291",
+          "value_sha256": "3f539cd174e2a9544c35181de764b6b7e81a1f45f5e0815a87394db14fb7ca21",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A89d55ce4fb37a378debf82718528c8a8",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "84bbd2000a725c8fe7d4",
+          "record_id": "doi_dedup___::89d55ce4fb37a378debf82718528c8a8",
+          "field": "license",
+          "json_pointer": "/instances/2/license",
+          "value": "CC BY",
+          "value_sha256": "fe6f63ffdbda20b467d7b70b133a04a48d597d054854b2c825e07b38da97bb62",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A89d55ce4fb37a378debf82718528c8a8",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "87c4dea48899b98ab395",
+          "record_id": "doi_dedup___::89d55ce4fb37a378debf82718528c8a8",
+          "field": "provenance_source",
+          "json_pointer": "/instances/2/collectedFrom/value",
+          "value": "ZENODO",
+          "value_sha256": "16c0e9bb7877daa27789db8db8bd7257bf5a53a1ce497ab498c74ef9c8fe4e12",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A89d55ce4fb37a378debf82718528c8a8",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "0f4161f5f0aa12c68239",
+          "record_id": "doi_dedup___::89d55ce4fb37a378debf82718528c8a8",
+          "field": "provenance_source",
+          "json_pointer": "/collectedFrom/0/value",
+          "value": "Datacite",
+          "value_sha256": "87d10c5da015804479991299e1bfccc3e58fe745838616cfdb208e5af28887e1",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A89d55ce4fb37a378debf82718528c8a8",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "651a8e4fabb1a247e653",
+          "record_id": "doi_dedup___::89d55ce4fb37a378debf82718528c8a8",
+          "field": "provenance_source",
+          "json_pointer": "/collectedFrom/1/value",
+          "value": "ZENODO",
+          "value_sha256": "16c0e9bb7877daa27789db8db8bd7257bf5a53a1ce497ab498c74ef9c8fe4e12",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A89d55ce4fb37a378debf82718528c8a8",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "728ee79ec5f87917f573",
+          "record_id": "doi_dedup___::89d55ce4fb37a378debf82718528c8a8",
+          "field": "description",
+          "json_pointer": "/descriptions/0",
+          "value": "This article explores the implementation of artificial intelligence in public administration through thelens of strategy, ethics, and public engagement. It reveals how innovations in the field of AI can transformmanagement processes, improving the level of services and simplifying the solution of complex tasks.Prospective directions and potential risks are discussed, with special emphasis on the importance ofan ethical approach and active involvement of citizens in decision–making processes. A critical analysisof current publications is provided, emphasizing the need for a deeper understanding of this dynamicfield. Also, this article examines the international experience of using artificial intelligence in publicadministration, provides examples of such use and a brief analysis. In conclusion, recommendationsare formulated for the development of more effective strategies for the use of AI that can be adaptedat the local and international levels.",
+          "value_sha256": "8bdc0e11faa35b2309c6ee766752df2f83f2c12d277a7ab0382b5d15e1f35a21",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A89d55ce4fb37a378debf82718528c8a8",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "html_to_text"
+        },
+        {
+          "claim_id": "4ce298c7561f5fcf88f6",
+          "record_id": "doi_dedup___::89d55ce4fb37a378debf82718528c8a8",
+          "field": "author",
+          "json_pointer": "/authors/0/fullName",
+          "value": "Buleiko, Valentyn",
+          "value_sha256": "1f85144bfe5c4eeaaacaf0569d4ec12c2b38fccf419ecf1e44f92d10a415bc99",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A89d55ce4fb37a378debf82718528c8a8",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "e83d78b46c70aca48f3e",
+          "record_id": "doi_dedup___::89d55ce4fb37a378debf82718528c8a8",
+          "field": "access_right",
+          "json_pointer": "/bestAccessRight/label",
+          "value": "OPEN",
+          "value_sha256": "be0a10fd97364a8fcdbc5bee5360b8ef41f3693ffcef3804485a3b96c2b2ab65",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A89d55ce4fb37a378debf82718528c8a8",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "3345e8cb39661cbae1ad",
+          "record_id": "doi_dedup___::89d55ce4fb37a378debf82718528c8a8",
+          "field": "citation_count",
+          "json_pointer": "/indicators/citationImpact/citationCount",
+          "value": 0.0,
+          "value_sha256": "8aed642bf5118b9d3c859bd4be35ecac75b6e873cce34e7b6f554b06f75550d7",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_dedup___%3A%3A89d55ce4fb37a378debf82718528c8a8",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "numeric_cast"
+        }
+      ],
+      "missing_required": [],
+      "ready_for_follow_up": true,
+      "decision": "accepted",
+      "review_note": "Directly addresses implementation strategies, ethics and public engagement in public administration."
+    },
+    {
+      "record_id": "doi_________::bdb247161edaa44c1e77e3c6d0570205",
+      "product_type": "publication",
+      "title": "AI-Driven Governance: Enhancing Transparency and Accountability in Public Administration",
+      "publication_date": "2025-02-20",
+      "pids": [
+        {
+          "scheme": "doi",
+          "value": "10.6914/dsvg.010101"
+        }
+      ],
+      "public_urls": [
+        "https://doi.org/10.6914/dsvg.010101"
+      ],
+      "licenses": [
+        "CC BY NC ND"
+      ],
+      "provenance_sources": [
+        "Crossref"
+      ],
+      "description": "Artificial Intelligence (AI) is transforming public administration by improving efficiency, enhancing transparency, and facilitating data-driven decision-making. This paper explores the integration of AI in government decision-making, examining its applications, challenges, and policy recommendations. The study highlights the role of AI in policy analysis, administrative efficiency, financial management, and public participation. Key challenges such as algorithmic bias, data privacy concerns, explainability issues, and regulatory gaps are discussed. The paper proposes a set of policy recommendations, including the establishment of AI ethics councils, implementation of explainability standards, enhancement of public AI literacy, and the creation of AI transparency laws. Future research should focus on hybrid human-machine governance models to ensure AI adoption aligns with democratic principles and accountability standards. Ultimately, responsible AI implementation can democratize governance, increase public trust, and lead to more effective and transparent public administration.",
+      "authors": [
+        "CHANGKUI LI"
+      ],
+      "organizations": [],
+      "projects": [],
+      "access_right": "OPEN",
+      "citation_count": 6.0,
+      "evidence": [
+        {
+          "claim_id": "32893c169dff64876bd3",
+          "record_id": "doi_________::bdb247161edaa44c1e77e3c6d0570205",
+          "field": "title",
+          "json_pointer": "/mainTitle",
+          "value": "AI-Driven Governance: Enhancing Transparency and Accountability in Public Administration",
+          "value_sha256": "b28ff7b2030f4ea15e6cabaee0aa2303ba338b20a8c4cf809e26ddf94f311138",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_________%3A%3Abdb247161edaa44c1e77e3c6d0570205",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "032b856be0a35abfd16d",
+          "record_id": "doi_________::bdb247161edaa44c1e77e3c6d0570205",
+          "field": "product_type",
+          "json_pointer": "/type",
+          "value": "publication",
+          "value_sha256": "1c89e8c8ddd1953ada748582dd97b728a98042a9ce445c4661b22aa203b9e54b",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_________%3A%3Abdb247161edaa44c1e77e3c6d0570205",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "36f2b5ac59fedd5b26d0",
+          "record_id": "doi_________::bdb247161edaa44c1e77e3c6d0570205",
+          "field": "publication_date",
+          "json_pointer": "/publicationDate",
+          "value": "2025-02-20",
+          "value_sha256": "2ccbae632644556fcee3dc6267ceb1fde1a0db270d84d81056d32ffd1361b2e3",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_________%3A%3Abdb247161edaa44c1e77e3c6d0570205",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "daf22bbc74cf0b336743",
+          "record_id": "doi_________::bdb247161edaa44c1e77e3c6d0570205",
+          "field": "pid",
+          "json_pointer": "/pids/0",
+          "value": {
+            "scheme": "doi",
+            "value": "10.6914/dsvg.010101"
+          },
+          "value_sha256": "3d7e1754b386937cd236f2a906f48124d8a3e06c39cc5f2311640747decb120d",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_________%3A%3Abdb247161edaa44c1e77e3c6d0570205",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "selected_fields"
+        },
+        {
+          "claim_id": "4bbd95ecc6168e48ad3d",
+          "record_id": "doi_________::bdb247161edaa44c1e77e3c6d0570205",
+          "field": "public_url",
+          "json_pointer": "/instances/0/urls/0",
+          "value": "https://doi.org/10.6914/dsvg.010101",
+          "value_sha256": "0668f04fac49812395e6ea0c56e04c877a86db2a9978405557a8de28f8af4b30",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_________%3A%3Abdb247161edaa44c1e77e3c6d0570205",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "c6fbead12efdeb971c55",
+          "record_id": "doi_________::bdb247161edaa44c1e77e3c6d0570205",
+          "field": "license",
+          "json_pointer": "/instances/0/license",
+          "value": "CC BY NC ND",
+          "value_sha256": "fac6e8b6210d2229ce6c3929a7f04e305da9415244e6b4e521a370de52a4535e",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_________%3A%3Abdb247161edaa44c1e77e3c6d0570205",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "5e82184df7f75b9cdb1e",
+          "record_id": "doi_________::bdb247161edaa44c1e77e3c6d0570205",
+          "field": "provenance_source",
+          "json_pointer": "/instances/0/collectedFrom/value",
+          "value": "Crossref",
+          "value_sha256": "a7e249258f6a8202d2c3304d3e710e3bc6fe0e3b6c47c1886f3373ef4af08281",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_________%3A%3Abdb247161edaa44c1e77e3c6d0570205",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "c7457ed684b6ea52ffa2",
+          "record_id": "doi_________::bdb247161edaa44c1e77e3c6d0570205",
+          "field": "provenance_source",
+          "json_pointer": "/collectedFrom/0/value",
+          "value": "Crossref",
+          "value_sha256": "a7e249258f6a8202d2c3304d3e710e3bc6fe0e3b6c47c1886f3373ef4af08281",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_________%3A%3Abdb247161edaa44c1e77e3c6d0570205",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "1d25fda294d4dc851be6",
+          "record_id": "doi_________::bdb247161edaa44c1e77e3c6d0570205",
+          "field": "description",
+          "json_pointer": "/descriptions/0",
+          "value": "Artificial Intelligence (AI) is transforming public administration by improving efficiency, enhancing transparency, and facilitating data-driven decision-making. This paper explores the integration of AI in government decision-making, examining its applications, challenges, and policy recommendations. The study highlights the role of AI in policy analysis, administrative efficiency, financial management, and public participation. Key challenges such as algorithmic bias, data privacy concerns, explainability issues, and regulatory gaps are discussed. The paper proposes a set of policy recommendations, including the establishment of AI ethics councils, implementation of explainability standards, enhancement of public AI literacy, and the creation of AI transparency laws. Future research should focus on hybrid human-machine governance models to ensure AI adoption aligns with democratic principles and accountability standards. Ultimately, responsible AI implementation can democratize governance, increase public trust, and lead to more effective and transparent public administration.",
+          "value_sha256": "439f0f2d0592422e9117ab03c3cc92a91e08b8a7d5b2eafad9204752f4e4c80c",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_________%3A%3Abdb247161edaa44c1e77e3c6d0570205",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "html_to_text"
+        },
+        {
+          "claim_id": "7e20dbd3d8d9d8383916",
+          "record_id": "doi_________::bdb247161edaa44c1e77e3c6d0570205",
+          "field": "author",
+          "json_pointer": "/authors/0/fullName",
+          "value": "CHANGKUI LI",
+          "value_sha256": "cf0c2e45ea1371e48dfc9316a71eec03954c6ecd9f7d1b9c05ad4e10dc53c13f",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_________%3A%3Abdb247161edaa44c1e77e3c6d0570205",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "feeb457af75126c98279",
+          "record_id": "doi_________::bdb247161edaa44c1e77e3c6d0570205",
+          "field": "access_right",
+          "json_pointer": "/bestAccessRight/label",
+          "value": "OPEN",
+          "value_sha256": "be0a10fd97364a8fcdbc5bee5360b8ef41f3693ffcef3804485a3b96c2b2ab65",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_________%3A%3Abdb247161edaa44c1e77e3c6d0570205",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "e71594159165a52b000d",
+          "record_id": "doi_________::bdb247161edaa44c1e77e3c6d0570205",
+          "field": "citation_count",
+          "json_pointer": "/indicators/citationImpact/citationCount",
+          "value": 6.0,
+          "value_sha256": "8ab31b5afaea56114427e1f01b81d001b079a0f59539f6db3f099816ca794055",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_________%3A%3Abdb247161edaa44c1e77e3c6d0570205",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "numeric_cast"
+        }
+      ],
+      "missing_required": [],
+      "ready_for_follow_up": true,
+      "decision": "rejected",
+      "review_note": "Broad governance essay with unclear methodology and limited evidence detail for this decision-oriented shortlist."
+    },
+    {
+      "record_id": "doi_________::b42c0e1cad56a2a72db0c9482af74a31",
+      "product_type": "publication",
+      "title": "The inclusion and participation of actors involved in artificial intelligence governance applied to public administrative systems and procedures",
+      "publication_date": "2025-10-28",
+      "pids": [
+        {
+          "scheme": "doi",
+          "value": "10.3389/fpos.2025.1570384"
+        }
+      ],
+      "public_urls": [
+        "https://doi.org/10.3389/fpos.2025.1570384"
+      ],
+      "licenses": [
+        "CC BY"
+      ],
+      "provenance_sources": [
+        "Crossref"
+      ],
+      "description": "The primary objective was to build a model that complements the provisions of the recent European Union AI regulation, the National Institute of Standards and Technology (NIST) Artificial Intelligence Risk Management Framework—which operationalizes the US President’s Executive Order 14110—and the first international standard for the Artificial Intelligence Management Systems (ISO/IEC 42001:2023) of the International Standardization Organization (ISO). This objective was a priority because Responsibility Articles 28 and 57 of the recent European Union regulations have set a deadline of August 2025 and August 2026 for designating an authority responsible for evaluations and testing before artificial intelligence (AI) systems are put into service. The previous objective analyzes the above regulations and provisions from the perspective of AI governance (AIG). That is, the approach seeks to balance the empowerment of algorithms in public administration with the citizen aspiration of empowerment. The method analytically reviews the stages and actions of an AI system to infer the design and development of the action and responsibilities of the actors involved in the AIG process from end to end. The results show a general AIG model for public administration that uses Artificial Intelligence before, during, and after its complete life cycle. The conclusions demand a holistic vision that includes both social and technical infrastructure.",
+      "authors": [
+        "Jorge Francisco Aguirre-Sala"
+      ],
+      "organizations": [
+        {
+          "id": "openorgs____::177aa51fef4c09de2c4920fcfc2a9168",
+          "legal_name": "Universidad Autónoma de Nuevo León",
+          "ror": [
+            "https://ror.org/01fh86n78"
+          ]
+        },
+        {
+          "id": "pending_org_::ceb09cd20bb5f431367c50eac820dffc",
+          "legal_name": "Instituto de Investigaciones Sociales",
+          "ror": [
+            "https://ror.org/02e6ysw16"
+          ]
+        },
+        {
+          "id": "pending_org_::f644ff0b85e4f7d391bfb2e2abe54601",
+          "legal_name": "Facultad de Filosofía y Letras (UBA)",
+          "ror": []
+        }
+      ],
+      "projects": [],
+      "access_right": "OPEN",
+      "citation_count": 0.0,
+      "evidence": [
+        {
+          "claim_id": "4c0d9539768554f3aaf6",
+          "record_id": "doi_________::b42c0e1cad56a2a72db0c9482af74a31",
+          "field": "title",
+          "json_pointer": "/mainTitle",
+          "value": "The inclusion and participation of actors involved in artificial intelligence governance applied to public administrative systems and procedures",
+          "value_sha256": "2b45bc86e04d822456be2e82602ff8acfa917dddeac626bbbef1a4482ff5d472",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_________%3A%3Ab42c0e1cad56a2a72db0c9482af74a31",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "5cc5f4f78a7a65f6d6f2",
+          "record_id": "doi_________::b42c0e1cad56a2a72db0c9482af74a31",
+          "field": "product_type",
+          "json_pointer": "/type",
+          "value": "publication",
+          "value_sha256": "1c89e8c8ddd1953ada748582dd97b728a98042a9ce445c4661b22aa203b9e54b",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_________%3A%3Ab42c0e1cad56a2a72db0c9482af74a31",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "5304ef4a4824f41170a5",
+          "record_id": "doi_________::b42c0e1cad56a2a72db0c9482af74a31",
+          "field": "publication_date",
+          "json_pointer": "/publicationDate",
+          "value": "2025-10-28",
+          "value_sha256": "5891dd57b48130e1d22ccb2e670e719a876cdd335bed6a6112c5deec7f699301",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_________%3A%3Ab42c0e1cad56a2a72db0c9482af74a31",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "b1a47b5ec3f8351f5515",
+          "record_id": "doi_________::b42c0e1cad56a2a72db0c9482af74a31",
+          "field": "pid",
+          "json_pointer": "/pids/0",
+          "value": {
+            "scheme": "doi",
+            "value": "10.3389/fpos.2025.1570384"
+          },
+          "value_sha256": "c4c7d723e49a812e3218b6f71c0d8de3d75789837979fe057273861766022b98",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_________%3A%3Ab42c0e1cad56a2a72db0c9482af74a31",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "selected_fields"
+        },
+        {
+          "claim_id": "b96e0ab02a31badf2dc6",
+          "record_id": "doi_________::b42c0e1cad56a2a72db0c9482af74a31",
+          "field": "public_url",
+          "json_pointer": "/instances/0/urls/0",
+          "value": "https://doi.org/10.3389/fpos.2025.1570384",
+          "value_sha256": "f3b28bf7c31b2955b1ac6264c59be7f269d7b6d777581010e507fc1e71477eec",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_________%3A%3Ab42c0e1cad56a2a72db0c9482af74a31",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "96bd09b60bf9da07aa5b",
+          "record_id": "doi_________::b42c0e1cad56a2a72db0c9482af74a31",
+          "field": "license",
+          "json_pointer": "/instances/0/license",
+          "value": "CC BY",
+          "value_sha256": "fe6f63ffdbda20b467d7b70b133a04a48d597d054854b2c825e07b38da97bb62",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_________%3A%3Ab42c0e1cad56a2a72db0c9482af74a31",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "7698d799c97e43c6d120",
+          "record_id": "doi_________::b42c0e1cad56a2a72db0c9482af74a31",
+          "field": "provenance_source",
+          "json_pointer": "/instances/0/collectedFrom/value",
+          "value": "Crossref",
+          "value_sha256": "a7e249258f6a8202d2c3304d3e710e3bc6fe0e3b6c47c1886f3373ef4af08281",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_________%3A%3Ab42c0e1cad56a2a72db0c9482af74a31",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "ec27993423adb17d6b0d",
+          "record_id": "doi_________::b42c0e1cad56a2a72db0c9482af74a31",
+          "field": "provenance_source",
+          "json_pointer": "/collectedFrom/0/value",
+          "value": "Crossref",
+          "value_sha256": "a7e249258f6a8202d2c3304d3e710e3bc6fe0e3b6c47c1886f3373ef4af08281",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_________%3A%3Ab42c0e1cad56a2a72db0c9482af74a31",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "ce0762728f5fa154d79a",
+          "record_id": "doi_________::b42c0e1cad56a2a72db0c9482af74a31",
+          "field": "description",
+          "json_pointer": "/descriptions/0",
+          "value": "The primary objective was to build a model that complements the provisions of the recent European Union AI regulation, the National Institute of Standards and Technology (NIST) Artificial Intelligence Risk Management Framework—which operationalizes the US President’s Executive Order 14110—and the first international standard for the Artificial Intelligence Management Systems (ISO/IEC 42001:2023) of the International Standardization Organization (ISO). This objective was a priority because Responsibility Articles 28 and 57 of the recent European Union regulations have set a deadline of August 2025 and August 2026 for designating an authority responsible for evaluations and testing before artificial intelligence (AI) systems are put into service. The previous objective analyzes the above regulations and provisions from the perspective of AI governance (AIG). That is, the approach seeks to balance the empowerment of algorithms in public administration with the citizen aspiration of empowerment. The method analytically reviews the stages and actions of an AI system to infer the design and development of the action and responsibilities of the actors involved in the AIG process from end to end. The results show a general AIG model for public administration that uses Artificial Intelligence before, during, and after its complete life cycle. The conclusions demand a holistic vision that includes both social and technical infrastructure.",
+          "value_sha256": "cde26fcb1a65ec50436d7847e64b87bfdd97676af5a9fd4a7bd9333bafbb96ec",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_________%3A%3Ab42c0e1cad56a2a72db0c9482af74a31",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "html_to_text"
+        },
+        {
+          "claim_id": "92ec89e5e3794f0fe380",
+          "record_id": "doi_________::b42c0e1cad56a2a72db0c9482af74a31",
+          "field": "author",
+          "json_pointer": "/authors/0/fullName",
+          "value": "Jorge Francisco Aguirre-Sala",
+          "value_sha256": "a8b4330b6d700c20d0825a7bd706ed5368bfa237c23745b10ebc689ea6214020",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_________%3A%3Ab42c0e1cad56a2a72db0c9482af74a31",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "cb2b1f95114e37d3f251",
+          "record_id": "doi_________::b42c0e1cad56a2a72db0c9482af74a31",
+          "field": "organization",
+          "json_pointer": "/organizations/0",
+          "value": {
+            "id": "openorgs____::177aa51fef4c09de2c4920fcfc2a9168",
+            "legal_name": "Universidad Autónoma de Nuevo León",
+            "ror": [
+              "https://ror.org/01fh86n78"
+            ]
+          },
+          "value_sha256": "534cf58b5a06c52d82d8e43f2c2f517438363c17588a2a169c6bd88a2b5c6b79",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_________%3A%3Ab42c0e1cad56a2a72db0c9482af74a31",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "selected_fields"
+        },
+        {
+          "claim_id": "67e8b25ca0f43e7043ab",
+          "record_id": "doi_________::b42c0e1cad56a2a72db0c9482af74a31",
+          "field": "organization",
+          "json_pointer": "/organizations/1",
+          "value": {
+            "id": "pending_org_::ceb09cd20bb5f431367c50eac820dffc",
+            "legal_name": "Instituto de Investigaciones Sociales",
+            "ror": [
+              "https://ror.org/02e6ysw16"
+            ]
+          },
+          "value_sha256": "d178d5433832e0bd804950c6d5be6004d64dda783a6f11914bb5583dc5eb9791",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_________%3A%3Ab42c0e1cad56a2a72db0c9482af74a31",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "selected_fields"
+        },
+        {
+          "claim_id": "cc9b59bd5549cda64f19",
+          "record_id": "doi_________::b42c0e1cad56a2a72db0c9482af74a31",
+          "field": "organization",
+          "json_pointer": "/organizations/2",
+          "value": {
+            "id": "pending_org_::f644ff0b85e4f7d391bfb2e2abe54601",
+            "legal_name": "Facultad de Filosofía y Letras (UBA)",
+            "ror": []
+          },
+          "value_sha256": "5cbc2b441b7d2ccc3817ce88899cf735c066fdeebad1464a60c6ba71b597deda",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_________%3A%3Ab42c0e1cad56a2a72db0c9482af74a31",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "selected_fields"
+        },
+        {
+          "claim_id": "45936804e713197c3108",
+          "record_id": "doi_________::b42c0e1cad56a2a72db0c9482af74a31",
+          "field": "access_right",
+          "json_pointer": "/bestAccessRight/label",
+          "value": "OPEN",
+          "value_sha256": "be0a10fd97364a8fcdbc5bee5360b8ef41f3693ffcef3804485a3b96c2b2ab65",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_________%3A%3Ab42c0e1cad56a2a72db0c9482af74a31",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "identity"
+        },
+        {
+          "claim_id": "afa4fd6753a433d54d12",
+          "record_id": "doi_________::b42c0e1cad56a2a72db0c9482af74a31",
+          "field": "citation_count",
+          "json_pointer": "/indicators/citationImpact/citationCount",
+          "value": 0.0,
+          "value_sha256": "8aed642bf5118b9d3c859bd4be35ecac75b6e873cce34e7b6f554b06f75550d7",
+          "source_url": "https://api.openaire.eu/graph/v3/research-products/doi_________%3A%3Ab42c0e1cad56a2a72db0c9482af74a31",
+          "retrieved_at": "2026-08-08T01:00:18.541752+00:00",
+          "kind": "graph_fact",
+          "normalization": "numeric_cast"
+        }
+      ],
+      "missing_required": [],
+      "ready_for_follow_up": true,
+      "decision": "accepted",
+      "review_note": "Directly addresses stakeholder participation in public-sector AI governance and relates EU, NIST and ISO governance frameworks."
+    }
+  ],
+  "warnings": [
+    "This pack verifies OpenAIRE metadata fields, not the scientific claims in the outputs.",
+    "The search is a reproducible shortlist, not a systematic or exhaustive review.",
+    "Citation counts and metadata completeness are not scientific quality scores.",
+    "No Alien MCP run is claimed in this build."
+  ]
+}
