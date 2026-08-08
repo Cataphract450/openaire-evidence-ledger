@@ -1,0 +1,87 @@
+1
+00:00:00,250 --> 00:00:04,394
+Evidence reviews can sound confident
+while hiding what came from the source,
+
+2
+00:00:04,474 --> 00:00:09,572
+what was inferred, and what was missing.
+This ledger keeps the boundary visible.
+
+3
+00:00:09,652 --> 00:00:13,656
+The public report is released:
+eight hydrated OpenAIRE records
+
+4
+00:00:13,736 --> 00:00:18,205
+and 144 source-bound claims answer
+one public-sector question.
+
+5
+00:00:18,285 --> 00:00:21,993
+Six records pass a deterministic
+metadata-completeness gate.
+
+6
+00:00:22,073 --> 00:00:26,882
+The Quebec dataset was accepted,
+while its missing persistent identifier
+
+7
+00:00:26,962 --> 00:00:29,316
+and explicit licence stay visible.
+
+8
+00:00:29,396 --> 00:00:33,950
+Every displayed field points to the exact
+OpenAIRE record and JSON pointer,
+
+9
+00:00:34,030 --> 00:00:39,073
+plus its entity URL, retrieval time,
+and SHA-256 value hash.
+
+10
+00:00:39,153 --> 00:00:42,282
+Metadata completeness is not
+scientific quality.
+
+11
+00:00:42,362 --> 00:00:47,791
+Human judgment stays separate:
+5 accepted, 3 rejected, none pending.
+
+12
+00:00:47,871 --> 00:00:50,345
+Every decision has a written rationale.
+
+13
+00:00:50,425 --> 00:00:55,893
+The checked snapshot builds JSON,
+Markdown, static HTML and a manifest.
+
+14
+00:00:55,973 --> 00:00:59,842
+Twenty-six tests pass,
+and the released pack validates.
+
+15
+00:00:59,922 --> 00:01:04,796
+Alien MCP has not run because access
+and legal clarification remain pending.
+
+16
+00:01:04,876 --> 00:01:09,544
+The report says not run;
+no tool, trace or success is simulated.
+
+17
+00:01:09,624 --> 00:01:14,513
+This is a reproducible starting point
+for human review, not a systematic review,
+
+18
+00:01:14,593 --> 00:01:18,502
+scientific verdict or automated
+policy recommendation.

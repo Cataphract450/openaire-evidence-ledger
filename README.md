@@ -130,8 +130,14 @@ fixture produces a valid pack.
   no pending records.
 
 See [`docs/submission-story.md`](docs/submission-story.md) for the short hackathon narrative and
-[`docs/architecture.md`](docs/architecture.md) for trust boundaries. The two-minute recording plan
-is in [`docs/demo-script.md`](docs/demo-script.md).
+[`docs/architecture.md`](docs/architecture.md) for trust boundaries. The final 79-second walkthrough
+is available as a [captioned MP4](docs/openaire-evidence-ledger-demo-2026.mp4), with matching
+[English captions](docs/openaire-evidence-ledger-demo-2026-en.srt) and the exact
+[script and reproduction evidence](docs/demo-script.md).
+
+The Pages workflow publishes stable public aliases for the
+[MP4](https://cataphract450.github.io/openaire-evidence-ledger/openaire-evidence-ledger-demo.mp4)
+and [English SRT](https://cataphract450.github.io/openaire-evidence-ledger/openaire-evidence-ledger-demo-en.srt).
 
 ## Attribution and licences
 
@@ -144,7 +150,8 @@ normalization, HTML-to-text description cleanup, report formatting, provenance p
 hashes. The original Graph records remain linked claim by claim.
 
 - source code: Apache License 2.0 (`LICENSE`);
-- documentation and generated sample reports authored in this repository: CC BY 4.0
+- documentation, generated sample reports, demo video, narration and captions authored in this
+  repository: CC BY 4.0
   (`LICENSE-DOCS.md`);
 - upstream OpenAIRE metadata keeps its CC BY 4.0 attribution and provenance.
 

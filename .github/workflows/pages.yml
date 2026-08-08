@@ -44,6 +44,8 @@ jobs:
           cp examples/output/manifest.json _site/manifest.json
           cp schema/evidence-pack.schema.json _site/schema/evidence-pack.schema.json
           cp LICENSE-DOCS.md _site/LICENSE-DOCS.md
+          cp docs/openaire-evidence-ledger-demo-2026.mp4 _site/openaire-evidence-ledger-demo.mp4
+          cp docs/openaire-evidence-ledger-demo-2026-en.srt _site/openaire-evidence-ledger-demo-en.srt
           touch _site/.nojekyll
 
       - name: Configure Pages

@@ -6,6 +6,7 @@ __pycache__/
 .playwright-cli/
 build/
 dist/
+output/
 *.egg-info/
 .env
 *.log
